@@ -1,1 +1,753 @@
-[]
+[
+  {
+    "id": "siervo-2013-nitrate-bp",
+    "title": "Inorganic nitrate and beetroot juice supplementation reduces blood pressure in adults: a systematic review and meta-analysis",
+    "authors": "Siervo M, Lara J, Ogbonmwan I, Mathers JC",
+    "journal": "J Nutr",
+    "year": 2013,
+    "pmid": "23596162",
+    "doi": "10.3945/jn.112.170233",
+    "studyType": "meta-analysis",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:23596162",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "whitehead-2014-oat-beta-glucan",
+    "title": "Cholesterol-lowering effects of oat β-glucan: a meta-analysis of randomized controlled trials",
+    "authors": "Whitehead A, Beck EJ, Tosh S, Wolever TM",
+    "journal": "Am J Clin Nutr",
+    "year": 2014,
+    "pmid": "25411276",
+    "doi": "10.3945/ajcn.114.086108",
+    "studyType": "meta-analysis",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:25411276",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "ha-2014-pulses-lipids",
+    "title": "Effect of dietary pulse intake on established therapeutic lipid targets for cardiovascular risk reduction: a systematic review and meta-analysis of randomized controlled trials",
+    "authors": "Ha V, Sievenpiper JL, de Souza RJ, Jayalath VH, Mirrahimi A, Agarwal A, et al.",
+    "journal": "CMAJ",
+    "year": 2014,
+    "pmid": "24710915",
+    "doi": "10.1503/cmaj.131727",
+    "studyType": "meta-analysis",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:24710915",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "ried-2013-garlic-lipids",
+    "title": "Effect of garlic on serum lipids: an updated meta-analysis",
+    "authors": "Ried K, Toben C, Fakler P",
+    "journal": "Nutr Rev",
+    "year": 2013,
+    "pmid": "23590705",
+    "doi": "10.1111/nure.12012",
+    "studyType": "meta-analysis",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:23590705",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "estruch-2018-predimed",
+    "title": "Primary Prevention of Cardiovascular Disease with a Mediterranean Diet Supplemented with Extra-Virgin Olive Oil or Nuts",
+    "authors": "Estruch R, Ros E, Salas-Salvadó J, Covas MI, Corella D, Arós F, et al.",
+    "journal": "N Engl J Med",
+    "year": 2018,
+    "pmid": "29897866",
+    "doi": "10.1056/NEJMoa1800389",
+    "studyType": "rct",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:29897866",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "beauchamp-2005-oleocanthal",
+    "title": "Phytochemistry: ibuprofen-like activity in extra-virgin olive oil",
+    "authors": "Beauchamp GK, Keast RS, Morel D, Lin J, Pika J, Han Q, et al.",
+    "journal": "Nature",
+    "year": 2005,
+    "pmid": "16136122",
+    "doi": "10.1038/437045a",
+    "studyType": "in-vitro",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:16136122",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "krikorian-2010-blueberry-memory",
+    "title": "Blueberry supplementation improves memory in older adults",
+    "authors": "Krikorian R, Shidler MD, Nash TA, Kalt W, Vinqvist-Tymchuk MR, Shukitt-Hale B, et al.",
+    "journal": "J Agric Food Chem",
+    "year": 2010,
+    "pmid": "20047325",
+    "doi": "10.1021/jf9029332",
+    "studyType": "rct",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:20047325",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "travica-2020-blueberry-cognition",
+    "title": "The effect of blueberry interventions on cognitive performance and mood: A systematic review of randomized controlled trials",
+    "authors": "Travica N, D'Cunha NM, Naumovski N, Kent K, Mellor DD, Firth J, et al.",
+    "journal": "Brain Behav Immun",
+    "year": 2020,
+    "pmid": "30999017",
+    "doi": "10.1016/j.bbi.2019.04.001",
+    "studyType": "systematic-review",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:30999017",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "ahles-2021-berry-anthocyanins",
+    "title": "Effects of Berry Anthocyanins on Cognitive Performance, Vascular Function and Cardiometabolic Risk Markers: A Systematic Review of Randomized Placebo-Controlled Intervention Studies in Humans",
+    "authors": "Ahles S, Joris PJ, Plat J",
+    "journal": "Int J Mol Sci",
+    "year": 2021,
+    "pmid": "34204250",
+    "doi": "10.3390/ijms22126482",
+    "studyType": "systematic-review",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:34204250",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "kalt-2008-anthocyanins-pig-brain",
+    "title": "Identification of anthocyanins in the liver, eye, and brain of blueberry-fed pigs",
+    "authors": "Kalt W, Blumberg JB, McDonald JE, Vinqvist-Tymchuk MR, Fillmore SA, Graf BA, et al.",
+    "journal": "J Agric Food Chem",
+    "year": 2008,
+    "pmid": "18211026",
+    "doi": "10.1021/jf071998l",
+    "studyType": "animal",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:18211026",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "johnson-2013-carotenoids-centenarians",
+    "title": "Relationship between Serum and Brain Carotenoids, α-Tocopherol, and Retinol Concentrations and Cognitive Performance in the Oldest Old from the Georgia Centenarian Study",
+    "authors": "Johnson EJ, Vishwanathan R, Johnson MA, Hausman DB, Davey A, Scott TM, et al.",
+    "journal": "J Aging Res",
+    "year": 2013,
+    "pmid": "23840953",
+    "doi": "10.1155/2013/951786",
+    "studyType": "cross-sectional",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:23840953",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "lindbergh-2018-lutein-brain",
+    "title": "Lutein and Zeaxanthin Influence Brain Function in Older Adults: A Randomized Controlled Trial",
+    "authors": "Lindbergh CA, Renzi-Hammond LM, Hammond BR, Terry DP, Mewborn CM, Puente AN, et al.",
+    "journal": "J Int Neuropsychol Soc",
+    "year": 2018,
+    "pmid": "28695791",
+    "doi": "10.1017/S1355617717000534",
+    "studyType": "rct",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:28695791",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "morris-2018-leafy-greens-cognition",
+    "title": "Nutrients and bioactives in green leafy vegetables and cognitive decline: Prospective study",
+    "authors": "Morris MC, Wang Y, Barnes LL, Bennett DA, Dawson-Hughes B, Booth SL",
+    "journal": "Neurology",
+    "year": 2018,
+    "pmid": "29263222",
+    "doi": "10.1212/WNL.0000000000004815",
+    "studyType": "cohort",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:29263222",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "aune-2011-fibre-crc",
+    "title": "Dietary fibre, whole grains, and risk of colorectal cancer: systematic review and dose-response meta-analysis of prospective studies",
+    "authors": "Aune D, Chan DS, Lau R, Vieira R, Greenwood DC, Kampman E, et al.",
+    "journal": "BMJ",
+    "year": 2011,
+    "pmid": "22074852",
+    "doi": "10.1136/bmj.d6617",
+    "studyType": "meta-analysis",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:22074852",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "okeefe-2016-diet-microbes-colon-cancer",
+    "title": "Diet, microorganisms and their metabolites, and colon cancer",
+    "authors": "O'Keefe SJ",
+    "journal": "Nat Rev Gastroenterol Hepatol",
+    "year": 2016,
+    "pmid": "27848961",
+    "doi": "10.1038/nrgastro.2016.165",
+    "studyType": "review",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:27848961",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "wastyk-2021-fermented-foods",
+    "title": "Gut-microbiota-targeted diets modulate human immune status",
+    "authors": "Wastyk HC, Fragiadakis GK, Perelman D, Dahan D, Merrill BD, Yu FB, et al.",
+    "journal": "Cell",
+    "year": 2021,
+    "pmid": "34256014",
+    "doi": "10.1016/j.cell.2021.06.019",
+    "studyType": "rct",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:34256014",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "le-chatelier-2013-microbiome-richness",
+    "title": "Richness of human gut microbiome correlates with metabolic markers",
+    "authors": "Le Chatelier E, Nielsen T, Qin J, Prifti E, Hildebrand F, Falony G, et al.",
+    "journal": "Nature",
+    "year": 2013,
+    "pmid": "23985870",
+    "doi": "10.1038/nature12506",
+    "studyType": "cross-sectional",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:23985870",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "egner-2001-chlorophyllin-aflatoxin",
+    "title": "Chlorophyllin intervention reduces aflatoxin-DNA adducts in individuals at high risk for liver cancer",
+    "authors": "Egner PA, Wang JB, Zhu YR, Zhang BC, Wu Y, Zhang QN, et al.",
+    "journal": "Proc Natl Acad Sci U S A",
+    "year": 2001,
+    "pmid": "11724948",
+    "doi": "10.1073/pnas.251536898",
+    "studyType": "rct",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:11724948",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "dashwood-1996-chlorophyll-haa",
+    "title": "Study of the forces of stabilizing complexes between chlorophylls and heterocyclic amine mutagens",
+    "authors": "Dashwood R, Yamane S, Larsen R",
+    "journal": "Environ Mol Mutagen",
+    "year": 1996,
+    "pmid": "8625957",
+    "doi": "10.1002/(SICI)1098-2280(1996)27:3<211::AID-EM6>3.0.CO;2-H",
+    "studyType": "in-vitro",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:8625957",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "wu-2013-cruciferous-crc",
+    "title": "Cruciferous vegetables intake and the risk of colorectal cancer: a meta-analysis of observational studies",
+    "authors": "Wu QJ, Yang Y, Vogtmann E, Wang J, Han LH, Li HL, et al.",
+    "journal": "Ann Oncol",
+    "year": 2013,
+    "pmid": "23211939",
+    "doi": "10.1093/annonc/mds601",
+    "studyType": "meta-analysis",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:23211939",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "egner-2014-broccoli-sprout-detox",
+    "title": "Rapid and sustainable detoxication of airborne pollutants by broccoli sprout beverage: results of a randomized clinical trial in China",
+    "authors": "Egner PA, Chen JG, Zarth AT, Ng DK, Wang JB, Kensler KH, et al.",
+    "journal": "Cancer Prev Res (Phila)",
+    "year": 2014,
+    "pmid": "24913818",
+    "doi": "10.1158/1940-6207.CAPR-14-0103",
+    "studyType": "rct",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:24913818",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "eagles-2020-cruciferous-drug-metabolism",
+    "title": "The Effects of Cruciferous Vegetable-Enriched Diets on Drug Metabolism: A Systematic Review and Meta-Analysis of Dietary Intervention Trials in Humans",
+    "authors": "Eagles SK, Gross AS, McLachlan AJ",
+    "journal": "Clin Pharmacol Ther",
+    "year": 2020,
+    "pmid": "32086800",
+    "doi": "10.1002/cpt.1811",
+    "studyType": "meta-analysis",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:32086800",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "peterson-2009-cyp1a2-feeding-trial",
+    "title": "CYP1A2, GSTM1, and GSTT1 polymorphisms and diet effects on CYP1A2 activity in a crossover feeding trial",
+    "authors": "Peterson S, Schwarz Y, Li SS, Li L, King IB, Chen C, et al.",
+    "journal": "Cancer Epidemiol Biomarkers Prev",
+    "year": 2009,
+    "pmid": "19843669",
+    "doi": "10.1158/1055-9965.EPI-09-0589",
+    "studyType": "rct",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:19843669",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "yang-2001-diallyl-sulfide",
+    "title": "Mechanisms of inhibition of chemical toxicity and carcinogenesis by diallyl sulfide (DAS) and related compounds from garlic",
+    "authors": "Yang CS, Chhabra SK, Hong JY, Smith TJ",
+    "journal": "J Nutr",
+    "year": 2001,
+    "pmid": "11238812",
+    "doi": "10.1093/jn/131.3.1041S",
+    "studyType": "review",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:11238812",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "munday-2001-allium-phase-2",
+    "title": "Relative activities of organosulfur compounds derived from onions and garlic in increasing tissue activities of quinone reductase and glutathione transferase in rat tissues",
+    "authors": "Munday R, Munday CM",
+    "journal": "Nutr Cancer",
+    "year": 2001,
+    "pmid": "11962257",
+    "doi": "10.1207/S15327914NC402_18",
+    "studyType": "animal",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:11962257",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "chang-2006-quercetin-cyp1b1",
+    "title": "Effect of Ginkgo biloba extract on procarcinogen-bioactivating human CYP1 enzymes: identification of isorhamnetin, kaempferol, and quercetin as potent inhibitors of CYP1B1",
+    "authors": "Chang TK, Chen J, Yeung EY",
+    "journal": "Toxicol Appl Pharmacol",
+    "year": 2006,
+    "pmid": "16226778",
+    "doi": "10.1016/j.taap.2005.09.007",
+    "studyType": "in-vitro",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:16226778",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "li-2019-shandong-trial",
+    "title": "Effects of Helicobacter pylori treatment and vitamin and garlic supplementation on gastric cancer incidence and mortality: follow-up of a randomized intervention trial",
+    "authors": "Li WQ, Zhang JY, Ma JL, Li ZX, Zhang L, Zhang Y, et al.",
+    "journal": "BMJ",
+    "year": 2019,
+    "pmid": "31511230",
+    "doi": "10.1136/bmj.l5016",
+    "studyType": "rct",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:31511230",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "turati-2015-allium-gastric-cancer",
+    "title": "Allium vegetable intake and gastric cancer: a case-control study and meta-analysis",
+    "authors": "Turati F, Pelucchi C, Guercio V, La Vecchia C, Galeone C",
+    "journal": "Mol Nutr Food Res",
+    "year": 2015,
+    "pmid": "25215621",
+    "doi": "10.1002/mnfr.201400496",
+    "studyType": "meta-analysis",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:25215621",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "howitz-2003-sirtuin-activators",
+    "title": "Small molecule activators of sirtuins extend Saccharomyces cerevisiae lifespan",
+    "authors": "Howitz KT, Bitterman KJ, Cohen HY, Lamming DW, Lavu S, Wood JG, et al.",
+    "journal": "Nature",
+    "year": 2003,
+    "pmid": "12939617",
+    "doi": "10.1038/nature01960",
+    "studyType": "in-vitro",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:12939617",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "stoner-1995-polyphenol-chemoprevention",
+    "title": "Polyphenols as cancer chemopreventive agents",
+    "authors": "Stoner GD, Mukhtar H",
+    "journal": "J Cell Biochem Suppl",
+    "year": 1995,
+    "pmid": "8538195",
+    "doi": "10.1002/jcb.240590822",
+    "studyType": "review",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:8538195",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "yang-2006-tea-polyphenol-targets",
+    "title": "Molecular targets for the cancer preventive activity of tea polyphenols",
+    "authors": "Yang CS, Lambert JD, Hou Z, Ju J, Lu G, Hao X",
+    "journal": "Mol Carcinog",
+    "year": 2006,
+    "pmid": "16652355",
+    "doi": "10.1002/mc.20228",
+    "studyType": "review",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:16652355",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "fang-2003-egcg-dnmt",
+    "title": "Tea polyphenol (-)-epigallocatechin-3-gallate inhibits DNA methyltransferase and reactivates methylation-silenced genes in cancer cell lines",
+    "authors": "Fang MZ, Wang Y, Ai N, Hou Z, Sun Y, Lu H, et al.",
+    "journal": "Cancer Res",
+    "year": 2003,
+    "pmid": "14633667",
+    "studyType": "in-vitro",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:14633667",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "filippini-2020-green-tea-cancer",
+    "title": "Green tea (Camellia sinensis) for the prevention of cancer",
+    "authors": "Filippini T, Malavolti M, Borrelli F, Izzo AA, Fairweather-Tait SJ, Horneber M, et al.",
+    "journal": "Cochrane Database Syst Rev",
+    "year": 2020,
+    "pmid": "32118296",
+    "doi": "10.1002/14651858.CD005004.pub3",
+    "studyType": "systematic-review",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:32118296",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "yang-2014-tea-t2d",
+    "title": "Tea consumption and risk of type 2 diabetes: a dose-response meta-analysis of cohort studies",
+    "authors": "Yang WS, Wang WY, Fan WY, Deng Q, Wang X",
+    "journal": "Br J Nutr",
+    "year": 2014,
+    "pmid": "24331002",
+    "doi": "10.1017/S0007114513003887",
+    "studyType": "meta-analysis",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:24331002",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "ding-2014-coffee-t2d",
+    "title": "Caffeinated and decaffeinated coffee consumption and risk of type 2 diabetes: a systematic review and a dose-response meta-analysis",
+    "authors": "Ding M, Bhupathiraju SN, Chen M, van Dam RM, Hu FB",
+    "journal": "Diabetes Care",
+    "year": 2014,
+    "pmid": "24459154",
+    "doi": "10.2337/dc13-1203",
+    "studyType": "meta-analysis",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:24459154",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "dehzad-2023-curcumin-inflammation",
+    "title": "Antioxidant and anti-inflammatory effects of curcumin/turmeric supplementation in adults: A GRADE-assessed systematic review and dose-response meta-analysis of randomized controlled trials",
+    "authors": "Dehzad MJ, Ghalandari H, Nouri M, Askarpour M",
+    "journal": "Cytokine",
+    "year": 2023,
+    "pmid": "36804260",
+    "doi": "10.1016/j.cyto.2023.156144",
+    "studyType": "meta-analysis",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:36804260",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "anand-2007-curcumin-bioavailability",
+    "title": "Bioavailability of curcumin: problems and promises",
+    "authors": "Anand P, Kunnumakkara AB, Newman RA, Aggarwal BB",
+    "journal": "Mol Pharm",
+    "year": 2007,
+    "pmid": "17999464",
+    "doi": "10.1021/mp700113r",
+    "studyType": "review",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:17999464",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "shoba-1998-piperine-curcumin",
+    "title": "Influence of piperine on the pharmacokinetics of curcumin in animals and human volunteers",
+    "authors": "Shoba G, Joy D, Joseph T, Majeed M, Rajendran R, Srinivas PS",
+    "journal": "Planta Med",
+    "year": 1998,
+    "pmid": "9619120",
+    "doi": "10.1055/s-2006-957450",
+    "studyType": "rct",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:9619120",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "morvaridzadeh-2020-ginger-inflammation",
+    "title": "Effect of ginger (Zingiber officinale) on inflammatory markers: A systematic review and meta-analysis of randomized controlled trials",
+    "authors": "Morvaridzadeh M, Fazelian S, Agah S, Khazdouz M, Rahimlou M, Agh F, et al.",
+    "journal": "Cytokine",
+    "year": 2020,
+    "pmid": "32763761",
+    "doi": "10.1016/j.cyto.2020.155224",
+    "studyType": "meta-analysis",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:32763761",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "allen-2013-cinnamon-t2d",
+    "title": "Cinnamon use in type 2 diabetes: an updated systematic review and meta-analysis",
+    "authors": "Allen RW, Schwartzman E, Baker WL, Coleman CI, Phung OJ",
+    "journal": "Ann Fam Med",
+    "year": 2013,
+    "pmid": "24019277",
+    "doi": "10.1370/afm.1517",
+    "studyType": "meta-analysis",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:24019277",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "zhu-2017-cinnamaldehyde-diabetes",
+    "title": "Cinnamaldehyde in diabetes: A review of pharmacology, pharmacokinetics and safety",
+    "authors": "Zhu R, Liu H, Liu C, Wang L, Ma R, Chen B, et al.",
+    "journal": "Pharmacol Res",
+    "year": 2017,
+    "pmid": "28559210",
+    "doi": "10.1016/j.phrs.2017.05.019",
+    "studyType": "review",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:28559210",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "yang-2005-curcumin-amyloid",
+    "title": "Curcumin inhibits formation of amyloid beta oligomers and fibrils, binds plaques, and reduces amyloid in vivo",
+    "authors": "Yang F, Lim GP, Begum AN, Ubeda OJ, Simmons MR, Ambegaokar SS, et al.",
+    "journal": "J Biol Chem",
+    "year": 2005,
+    "pmid": "15590663",
+    "doi": "10.1074/jbc.M404751200",
+    "studyType": "animal",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:15590663",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "ringman-2012-curcumin-alzheimers",
+    "title": "Oral curcumin for Alzheimer's disease: tolerability and efficacy in a 24-week randomized, double blind, placebo-controlled study",
+    "authors": "Ringman JM, Frautschy SA, Teng E, Begum AN, Bardens J, Beigi M, et al.",
+    "journal": "Alzheimers Res Ther",
+    "year": 2012,
+    "pmid": "23107780",
+    "doi": "10.1186/alzrt146",
+    "studyType": "rct",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:23107780",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "okunade-2018-mustard-sulforaphane",
+    "title": "Supplementation of the Diet by Exogenous Myrosinase via Mustard Seeds to Increase the Bioavailability of Sulforaphane in Healthy Human Subjects after the Consumption of Cooked Broccoli",
+    "authors": "Okunade O, Niranjan K, Ghawi SK, Kuhnle G, Methven L",
+    "journal": "Mol Nutr Food Res",
+    "year": 2018,
+    "pmid": "29806738",
+    "doi": "10.1002/mnfr.201700980",
+    "studyType": "rct",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:29806738",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "song-2001-garlic-heating",
+    "title": "The influence of heating on the anticancer properties of garlic",
+    "authors": "Song K, Milner JA",
+    "journal": "J Nutr",
+    "year": 2001,
+    "pmid": "11238815",
+    "doi": "10.1093/jn/131.3.1054S",
+    "studyType": "review",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:11238815",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "muraki-2013-fruit-juice-t2d",
+    "title": "Fruit consumption and risk of type 2 diabetes: results from three prospective longitudinal cohort studies",
+    "authors": "Muraki I, Imamura F, Manson JE, Hu FB, Willett WC, van Dam RM, et al.",
+    "journal": "BMJ",
+    "year": 2013,
+    "pmid": "23990623",
+    "doi": "10.1136/bmj.f5001",
+    "studyType": "cohort",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:23990623",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "lorenz-2007-tea-milk",
+    "title": "Addition of milk prevents vascular protective effects of tea",
+    "authors": "Lorenz M, Jochmann N, von Krosigk A, Martus P, Baumann G, Stangl K, et al.",
+    "journal": "Eur Heart J",
+    "year": 2007,
+    "pmid": "17213230",
+    "doi": "10.1093/eurheartj/ehl442",
+    "studyType": "rct",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:17213230",
+      "license": "original",
+      "retrievedAt": "2026-11-28"
+    }
+  }
+]

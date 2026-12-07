@@ -12,7 +12,10 @@
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[cruciferous].prep",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "okunade-2018-mustard-sulforaphane"
+    ]
   },
   {
     "id": "allium-prep",
@@ -27,7 +30,10 @@
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[allium].prep",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "song-2001-garlic-heating"
+    ]
   },
   {
     "id": "berry-prep",
@@ -42,7 +48,10 @@
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[berry].prep",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "muraki-2013-fruit-juice-t2d"
+    ]
   },
   {
     "id": "leafy-prep",
@@ -57,7 +66,10 @@
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[leafy].prep",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "dashwood-1996-chlorophyll-haa"
+    ]
   },
   {
     "id": "tea-prep",
@@ -72,7 +84,10 @@
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[tea].prep",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "lorenz-2007-tea-milk"
+    ]
   },
   {
     "id": "spice-prep",
@@ -87,6 +102,9 @@
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[spice].prep",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "shoba-1998-piperine-curcumin"
+    ]
   }
 ]

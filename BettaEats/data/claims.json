@@ -16,7 +16,11 @@
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[cruciferous].benefits[0]",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "egner-2014-broccoli-sprout-detox",
+      "wu-2013-cruciferous-crc"
+    ]
   },
   {
     "id": "cruciferous-cyp1a2-inhibition",
@@ -35,7 +39,11 @@
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[cruciferous].benefits[1]",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "eagles-2020-cruciferous-drug-metabolism",
+      "peterson-2009-cyp1a2-feeding-trial"
+    ]
   },
   {
     "id": "cruciferous-gst-induction",
@@ -54,7 +62,8 @@
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[cruciferous].benefits[2]",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": []
   },
   {
     "id": "allium-phase-2-enzymes",
@@ -81,7 +90,11 @@
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[allium].benefits[0]",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "yang-2001-diallyl-sulfide",
+      "munday-2001-allium-phase-2"
+    ]
   },
   {
     "id": "allium-quercetin-cyp1",
@@ -104,7 +117,10 @@
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[allium].benefits[1]",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "chang-2006-quercetin-cyp1b1"
+    ]
   },
   {
     "id": "allium-h-pylori",
@@ -123,7 +139,11 @@
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[allium].benefits[2]",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "li-2019-shandong-trial",
+      "turati-2015-allium-gastric-cancer"
+    ]
   },
   {
     "id": "berry-resveratrol-sirt1",
@@ -146,7 +166,10 @@
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[berry].benefits[0]",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "howitz-2003-sirtuin-activators"
+    ]
   },
   {
     "id": "berry-anthocyanins-neuroinflammation",
@@ -169,7 +192,11 @@
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[berry].benefits[1]",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "kalt-2008-anthocyanins-pig-brain",
+      "ahles-2021-berry-anthocyanins"
+    ]
   },
   {
     "id": "berry-ellagic-acid-carcinogens",
@@ -192,7 +219,10 @@
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[berry].benefits[2]",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "stoner-1995-polyphenol-chemoprevention"
+    ]
   },
   {
     "id": "leafy-chlorophyll-carcinogen-binding",
@@ -215,7 +245,11 @@
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[leafy].benefits[0]",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "dashwood-1996-chlorophyll-haa",
+      "egner-2001-chlorophyllin-aflatoxin"
+    ]
   },
   {
     "id": "leafy-nitrates-blood-pressure",
@@ -238,7 +272,10 @@
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[leafy].benefits[1]",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "siervo-2013-nitrate-bp"
+    ]
   },
   {
     "id": "leafy-lutein-neuroprotection",
@@ -261,7 +298,11 @@
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[leafy].benefits[2]",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "johnson-2013-carotenoids-centenarians",
+      "lindbergh-2018-lutein-brain"
+    ]
   },
   {
     "id": "tea-egcg-multi-target",
@@ -284,7 +325,11 @@
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[tea].benefits[0]",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "yang-2006-tea-polyphenol-targets",
+      "filippini-2020-green-tea-cancer"
+    ]
   },
   {
     "id": "tea-dnmt-tumor-suppressors",
@@ -303,7 +348,10 @@
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[tea].benefits[1]",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "fang-2003-egcg-dnmt"
+    ]
   },
   {
     "id": "tea-chlorogenic-acid-t2d",
@@ -326,7 +374,11 @@
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[tea].benefits[2]",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "yang-2014-tea-t2d",
+      "ding-2014-coffee-t2d"
+    ]
   },
   {
     "id": "spice-curcumin-nf-kb",
@@ -349,7 +401,11 @@
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[spice].benefits[0]",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "dehzad-2023-curcumin-inflammation",
+      "anand-2007-curcumin-bioavailability"
+    ]
   },
   {
     "id": "spice-gingerols-cox-2",
@@ -372,7 +428,10 @@
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[spice].benefits[1]",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "morvaridzadeh-2020-ginger-inflammation"
+    ]
   },
   {
     "id": "spice-cinnamaldehyde-ampk",
@@ -395,7 +454,11 @@
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[spice].benefits[2]",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "allen-2013-cinnamon-t2d",
+      "zhu-2017-cinnamaldehyde-diabetes"
+    ]
   },
   {
     "id": "heart-arterial-protection",
@@ -427,7 +490,11 @@
       "sourceId": "src/constants/data.ts@06ac4e5#ORGANS[heart].cards[0]",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "estruch-2018-predimed",
+      "beauchamp-2005-oleocanthal"
+    ]
   },
   {
     "id": "heart-blood-pressure",
@@ -459,7 +526,10 @@
       "sourceId": "src/constants/data.ts@06ac4e5#ORGANS[heart].cards[1]",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "siervo-2013-nitrate-bp"
+    ]
   },
   {
     "id": "heart-cholesterol",
@@ -491,7 +561,12 @@
       "sourceId": "src/constants/data.ts@06ac4e5#ORGANS[heart].cards[2]",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "whitehead-2014-oat-beta-glucan",
+      "ha-2014-pulses-lipids",
+      "ried-2013-garlic-lipids"
+    ]
   },
   {
     "id": "brain-neuroinflammation",
@@ -523,7 +598,11 @@
       "sourceId": "src/constants/data.ts@06ac4e5#ORGANS[brain].cards[0]",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "krikorian-2010-blueberry-memory",
+      "travica-2020-blueberry-cognition"
+    ]
   },
   {
     "id": "brain-amyloid-tau",
@@ -563,7 +642,11 @@
       "sourceId": "src/constants/data.ts@06ac4e5#ORGANS[brain].cards[1]",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "yang-2005-curcumin-amyloid",
+      "ringman-2012-curcumin-alzheimers"
+    ]
   },
   {
     "id": "brain-cognitive-reserve",
@@ -595,7 +678,10 @@
       "sourceId": "src/constants/data.ts@06ac4e5#ORGANS[brain].cards[2]",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "morris-2018-leafy-greens-cognition"
+    ]
   },
   {
     "id": "colon-butyrate",
@@ -627,7 +713,11 @@
       "sourceId": "src/constants/data.ts@06ac4e5#ORGANS[colon].cards[0]",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "aune-2011-fibre-crc",
+      "okeefe-2016-diet-microbes-colon-cancer"
+    ]
   },
   {
     "id": "colon-microbiome-diversity",
@@ -659,7 +749,11 @@
       "sourceId": "src/constants/data.ts@06ac4e5#ORGANS[colon].cards[1]",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "wastyk-2021-fermented-foods",
+      "le-chatelier-2013-microbiome-richness"
+    ]
   },
   {
     "id": "colon-carcinogen-trapping",
@@ -691,6 +785,9 @@
       "sourceId": "src/constants/data.ts@06ac4e5#ORGANS[colon].cards[2]",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "dashwood-1996-chlorophyll-haa"
+    ]
   }
 ]
