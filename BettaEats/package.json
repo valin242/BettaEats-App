@@ -7,6 +7,7 @@
     "@expo-google-fonts/lora": "^0.4.2",
     "@expo/ui": "~56.0.18",
     "@react-native-async-storage/async-storage": "2.2.0",
+    "eslint-config-expo": "~56.0.4",
     "expo": "~56.0.12",
     "expo-constants": "~56.0.18",
     "expo-device": "~56.0.4",
@@ -35,6 +36,8 @@
   "devDependencies": {
     "@types/node": "^20.19.43",
     "@types/react": "~19.2.2",
+    "eslint": "^9.39.5",
+    "eslint-config-expo": "~56.0.4",
     "tsx": "^4.23.15",
     "typescript": "~6.0.3"
   },
@@ -48,7 +51,8 @@
     "db:build": "tsx scripts/db/cli.ts build",
     "db:build:commercial": "tsx scripts/db/cli.ts build --profile=commercial",
     "db:check": "tsx scripts/db/cli.ts check",
-    "typecheck": "tsc --noEmit && tsc --noEmit -p scripts"
+    "typecheck": "tsc --noEmit && tsc --noEmit -p scripts",
+    "test": "tsx --test scripts/db/*.test.ts"
   },
   "private": true
 }

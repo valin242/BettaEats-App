@@ -9,7 +9,11 @@ Expo SDK 56 · React Native 0.85 · TypeScript
 npm install
 npm run web        # run in the browser
 npm run typecheck  # app and scripts
+npm run lint       # ESLint, with Expo's config
+npm test           # validator tests
 ```
+
+CI runs all of these, plus `npm run db:check`, on every push to `main` and every pull request.
 
 ## The database
 

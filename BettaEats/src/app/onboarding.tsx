@@ -47,7 +47,7 @@ export default function OnboardingScreen() {
         <Text style={styles.logoEmoji}>🥦</Text>
       </View>
 
-      <Text style={styles.headline}>Eat for the body{'\n'}you're building.</Text>
+      <Text style={styles.headline}>Eat for the body{'\n'}you’re building.</Text>
       <Text style={styles.body}>
         BettaEats turns peer-reviewed nutritional biochemistry into something you can look up in
         seconds — what a food contains, what it protects, and how to prepare it for maximum effect.
