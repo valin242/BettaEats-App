@@ -10,7 +10,7 @@ export const Colors = {
   fg1: '#1c2b1c',
   fg2: '#3d5a3e',
   fg3: '#5a6a5a',
-  fg4: '#7a8f7b',
+  fg4: '#5b6e5c',
   fg5: '#a0b0a0',
   fgOnDark: '#ffffff',
   fgOnDarkMuted: '#a8c5a8',
@@ -107,5 +107,5 @@ export const EvidenceColors: Record<EvidenceLevel | 'unverified', { bg: string; 
   mixed: { bg: '#fef8e7', fg: '#b07000', border: '#f0d080' },
   correlational: { bg: '#f3eaf8', fg: '#7b3fa0', border: '#c49fd8' },
   preclinical: { bg: '#f0f4f0', fg: '#5a6a5a', border: '#c8d4c8' },
-  unverified: { bg: '#ffffff', fg: '#7a8f7b', border: '#a0b0a0' },
+  unverified: { bg: '#ffffff', fg: '#5b6e5c', border: '#a0b0a0' },
 };

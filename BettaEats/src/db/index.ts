@@ -171,21 +171,48 @@ const systemIndex: Indexed<BodySystem>[] = db.systems.map((system) => {
   };
 });
 
-/** Records matching the query, best tier first; ties keep data order. */
-const rank = <T,>(index: Indexed<T>[], query: string): T[] =>
+/** Records some tier of which passes `tierOf`, best tier first; ties keep data order. */
+const rank = <T,>(index: Indexed<T>[], tierOf: (tiers: Tiers) => number): T[] =>
   index
-    .map(({ item, tiers: t }) => ({ item, tier: t.findIndex((text) => text.includes(query)) }))
+    .map(({ item, tiers: t }) => ({ item, tier: tierOf(t) }))
     .filter(({ tier }) => tier !== -1)
     .sort((a, b) => a.tier - b.tier)
     .map(({ item }) => item);
+
+const FILLER = new Set(['a', 'an', 'and', 'for', 'in', 'of', 'on', 'or', 'the', 'to', 'with']);
+const splitWords = (text: string) => text.split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+
+/** Words match from their start; one- and two-letter words must match whole, or "c" would match nearly everything. */
+const hasWord = (text: string, word: string) =>
+  splitWords(text).some((w) => (word.length < 3 ? w === word : w.startsWith(word)));
+
+/** The weakest tier needed to cover every word, or -1 if some word matches nowhere. */
+function tierOfWords(t: Tiers, words: string[]): number {
+  const found = words.map((word) => t.findIndex((text) => hasWord(text, word)));
+  return found.includes(-1) ? -1 : Math.max(...found);
+}
 
 export interface SearchResults {
   groups: FoodGroup[];
   systems: BodySystem[];
 }
 
+/**
+ * Looks for the query as a phrase first. Only if nothing contains it are its words matched
+ * separately, so "garlic blood pressure" works without loosening a query that already does.
+ */
 export function search(query: string): SearchResults {
   const q = normalize(query.trim());
   if (!q) return { groups: db.foodGroups, systems: [] };
-  return { groups: rank(groupIndex, q), systems: rank(systemIndex, q) };
+
+  const find = (tierOf: (tiers: Tiers) => number): SearchResults => ({
+    groups: rank(groupIndex, tierOf),
+    systems: rank(systemIndex, tierOf),
+  });
+
+  const phrase = find((t) => t.findIndex((text) => text.includes(q)));
+  if (phrase.groups.length + phrase.systems.length > 0) return phrase;
+
+  const words = splitWords(q).filter((word) => !FILLER.has(word));
+  return words.length > 0 ? find((t) => tierOfWords(t, words)) : phrase;
 }

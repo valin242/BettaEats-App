@@ -40,7 +40,7 @@ export default function AppBar({
   return (
     <View style={[styles.container, { paddingTop: insets.top + Spacing.sp3 }, Shadows.shadowHeader]}>
       {onBack && (
-        <TouchableOpacity onPress={onBack} activeOpacity={0.7} style={styles.backBtn}>
+        <TouchableOpacity onPress={onBack} activeOpacity={0.7} style={styles.backBtn} accessibilityRole="button" accessibilityLabel={backLabel ?? 'Back'}>
           <Text style={styles.backText}>← {backLabel ?? 'Back'}</Text>
         </TouchableOpacity>
       )}
@@ -61,18 +61,22 @@ export default function AppBar({
             value={search}
             onChangeText={onSearchChange}
             placeholder="Search foods, compounds, conditions…"
+            accessibilityLabel="Search foods, compounds, and conditions"
             placeholderTextColor={Colors.fg4}
           />
         </View>
       )}
       {tabs && onTab && (
-        <View style={styles.tabsRow}>
+        <View style={styles.tabsRow} accessibilityRole="tablist">
           {tabs.map((t) => (
             <TouchableOpacity
               key={t.id}
               style={[styles.tab, activeTab === t.id && styles.tabActive]}
               onPress={() => onTab(t.id)}
               activeOpacity={0.7}
+              accessibilityRole="tab"
+              aria-selected={activeTab === t.id}
+              accessibilityLabel={`${t.label}, ${t.count}`}
             >
               <Text style={styles.tabEmoji}>{t.emoji}</Text>
               <Text style={[styles.tabLabel, activeTab === t.id && styles.tabLabelActive]}>

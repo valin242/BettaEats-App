@@ -32,6 +32,7 @@ export default function Btn({
       ]}
       onPress={onPress}
       activeOpacity={0.7}
+      accessibilityRole="button"
     >
       <Text style={[styles.label, size === 'sm' && styles.labelSm, variant !== 'primary' && styles.labelAlt]}>
         {children}

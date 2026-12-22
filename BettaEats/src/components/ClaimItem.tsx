@@ -5,7 +5,7 @@ import EvidenceBadge from '@/components/ui/EvidenceBadge';
 import { Colors, FontFamily, Spacing } from '@/constants/tokens';
 import { citationsFor, foodSubjectNames, levelOf } from '@/db';
 import type { Citation, Claim } from '@/db/schema';
-import { STUDY_TYPE_LABELS } from '@/db/vocab';
+import { DIRECTION_LABELS, STUDY_TYPE_LABELS } from '@/db/vocab';
 
 interface Props {
   claim: Claim;
@@ -16,10 +16,17 @@ interface Props {
 
 export default function ClaimItem({ claim, accent, showFoods = false }: Props) {
   const citations = citationsFor(claim);
+  // Protective is the default reading, so only the other directions are called out.
+  const protective = claim.direction === 'protective';
   const foods = showFoods ? foodSubjectNames(claim) : [];
 
   return (
     <View style={styles.item}>
+      {protective ? null : (
+        <Text style={[styles.direction, claim.direction === 'harmful' && styles.directionHarmful]}>
+          {DIRECTION_LABELS[claim.direction]}
+        </Text>
+      )}
       {claim.headline ? <Text style={[styles.headline, { color: accent }]}>{claim.headline}</Text> : null}
       <Text style={styles.statement}>{claim.statement}</Text>
       {claim.status === 'verified' && claim.effectSize ? (
@@ -27,7 +34,8 @@ export default function ClaimItem({ claim, accent, showFoods = false }: Props) {
       ) : null}
       {foods.length > 0 ? (
         <Text style={[styles.foods, { color: accent }]}>
-          🥗 Key foods: <Text style={styles.foodsDetail}>{foods.join(', ')}</Text>
+          {protective ? '🥗 Key foods: ' : 'Foods studied: '}
+          <Text style={styles.foodsDetail}>{foods.join(', ')}</Text>
         </Text>
       ) : null}
       <View style={styles.badgeRow}>
@@ -79,6 +87,21 @@ function CitationRow({ citation: c }: { citation: Citation }) {
 const styles = StyleSheet.create({
   item: {
     gap: 6,
+  },
+  direction: {
+    alignSelf: 'flex-start',
+    fontFamily: FontFamily.uiBold,
+    fontSize: 11,
+    lineHeight: 18,
+    paddingHorizontal: 8,
+    borderRadius: 4,
+    overflow: 'hidden',
+    color: Colors.warnFg,
+    backgroundColor: Colors.warnBg,
+  },
+  directionHarmful: {
+    color: Colors.dangerFg,
+    backgroundColor: Colors.dangerBg,
   },
   headline: {
     fontFamily: FontFamily.uiBold,

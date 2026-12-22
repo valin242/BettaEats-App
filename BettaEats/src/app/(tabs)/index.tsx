@@ -32,6 +32,8 @@ export default function SearchScreen() {
         contentContainerStyle={styles.content}
         showsVerticalScrollIndicator={false}
         keyboardDismissMode="on-drag"
+        // Let the first tap on a result open it, rather than only closing the keyboard.
+        keyboardShouldPersistTaps="handled"
       >
         {trimmed && total === 0 ? (
           <View style={styles.empty}>

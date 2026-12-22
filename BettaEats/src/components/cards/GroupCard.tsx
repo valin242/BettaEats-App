@@ -43,7 +43,7 @@ export default function GroupCard({ group, onPress }: Props) {
         </View>
         <View style={styles.tagsRow}>
           {indications.map((i) => (
-            <Tag key={i.id} label={i.name} bg={palette.bg} color={palette.accent} />
+            <Tag key={i.id} label={i.name} bg="#fff" color={palette.accent} />
           ))}
         </View>
         <View style={styles.footer}>

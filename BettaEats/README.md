@@ -10,7 +10,7 @@ npm install
 npm run web        # run in the browser
 npm run typecheck  # app and scripts
 npm run lint       # ESLint, with Expo's config
-npm test           # validator tests
+npm test           # validator and search tests
 ```
 
 CI runs all of these, plus `npm run db:check`, on every push to `main` and every pull request.
@@ -23,7 +23,7 @@ Everything the app shows comes from the JSON files in `data/`, one per collectio
 | File | Holds |
 | --- | --- |
 | `food-groups.json` | The canonical food groups, with their colours |
-| `foods.json` | Individual foods, each in at most one group |
+| `foods.json` | Individual foods, each in any number of groups |
 | `compounds.json` | Compounds and compound classes, with aliases for search |
 | `constituents.json` | Which foods or groups contain which compounds |
 | `systems.json` | Body systems: heart, brain, colon |

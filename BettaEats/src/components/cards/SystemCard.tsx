@@ -23,7 +23,7 @@ export default function SystemCard({ system }: { system: BodySystem }) {
           <Text style={styles.emoji}>{system.emoji}</Text>
           <View style={styles.titleText}>
             <Text style={styles.name}>{system.name}</Text>
-            <Text style={styles.subLabel}>Most-cited foods</Text>
+            <Text style={styles.subLabel}>Most-mentioned foods</Text>
           </View>
           <TouchableOpacity
             onPress={() => toggleSaved('system', system.id)}
@@ -32,14 +32,14 @@ export default function SystemCard({ system }: { system: BodySystem }) {
             accessibilityLabel={saved ? `Remove ${system.name} from saved` : `Save ${system.name}`}
             accessibilityState={{ selected: saved }}
           >
-            <Text style={[styles.save, { color: palette.accent }, !saved && styles.saveIdle]}>
+            <Text style={[styles.save, { color: palette.accent }]}>
               {saved ? '🔖 Saved' : 'Save'}
             </Text>
           </TouchableOpacity>
         </View>
         <View style={styles.tagsRow}>
           {topFoodsForSystem(system.id).map((name) => (
-            <Tag key={name} label={name} bg={palette.bg} color={palette.accent} />
+            <Tag key={name} label={name} bg="#fff" color={palette.accent} />
           ))}
         </View>
       </View>
@@ -54,7 +54,7 @@ export default function SystemCard({ system }: { system: BodySystem }) {
                 onPress={() => setOpenRow(open ? null : indication.id)}
                 activeOpacity={0.7}
                 accessibilityRole="button"
-                accessibilityState={{ expanded: open }}
+                aria-expanded={open}
               >
                 <Text style={styles.rowTitle}>{indication.name}</Text>
                 <Text style={styles.rowCount}>{claims.length}</Text>
@@ -115,9 +115,6 @@ const styles = StyleSheet.create({
   save: {
     fontFamily: FontFamily.uiBold,
     fontSize: 12,
-  },
-  saveIdle: {
-    opacity: 0.75,
   },
   tagsRow: {
     flexDirection: 'row',

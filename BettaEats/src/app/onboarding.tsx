@@ -15,7 +15,7 @@ const FEATURES = [
   {
     em: '❤️',
     h: 'Search by organ & condition',
-    s: 'Find what protects the heart, brain, gut and immune system.',
+    s: 'Find what protects the heart, brain and gut.',
   },
   {
     em: '📊',

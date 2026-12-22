@@ -1,4 +1,4 @@
-import { router, useLocalSearchParams } from 'expo-router';
+import { useLocalSearchParams } from 'expo-router';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 
 import ClaimItem from '@/components/ClaimItem';
@@ -21,6 +21,7 @@ import {
   prepNotesForGroup,
   verifiedCount,
 } from '@/db';
+import { goBack } from '@/utils/navigation';
 
 export default function GroupDetailScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
@@ -29,8 +30,11 @@ export default function GroupDetailScreen() {
 
   if (!group) {
     return (
-      <View style={styles.notFound}>
-        <Text style={styles.notFoundText}>Food group not found.</Text>
+      <View style={styles.container}>
+        <AppBar onBack={goBack} title="" />
+        <View style={styles.notFound}>
+          <Text style={styles.notFoundText}>Food group not found.</Text>
+        </View>
       </View>
     );
   }
@@ -44,7 +48,7 @@ export default function GroupDetailScreen() {
 
   return (
     <View style={styles.container}>
-      <AppBar onBack={() => router.back()} title="" />
+      <AppBar onBack={goBack} title="" />
       <ScrollView style={styles.scroll} contentContainerStyle={styles.content} showsVerticalScrollIndicator={false}>
         <View style={[styles.hero, { backgroundColor: palette.bg, borderBottomColor: palette.border }]}>
           <Text style={styles.heroEmoji}>{group.emoji}</Text>

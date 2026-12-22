@@ -168,7 +168,7 @@ const styles = StyleSheet.create({
   footer: {
     fontFamily: FontFamily.ui,
     fontSize: 11,
-    color: Colors.fg5,
+    color: Colors.fg4,
     textAlign: 'center',
     lineHeight: 17,
     marginTop: Spacing.sp7,

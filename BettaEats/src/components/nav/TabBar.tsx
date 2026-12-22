@@ -38,7 +38,7 @@ export default function TabBar({ state, navigation }: BottomTabBarProps) {
             onPress={() => goTo(tab.name)}
             activeOpacity={0.7}
             accessibilityRole="tab"
-            accessibilityState={{ selected: active }}
+            aria-selected={active}
             accessibilityLabel={tab.label}
           >
             <Text style={[styles.emoji, !active && styles.emojiInactive]}>{tab.emoji}</Text>
