@@ -171,5 +171,20 @@
       "license": "original",
       "retrievedAt": "2026-09-29"
     }
+  },
+  {
+    "id": "medicine-interactions",
+    "name": "Medicine interactions",
+    "kind": "condition",
+    "aliases": [
+      "Drug interactions",
+      "Food and drug interactions"
+    ],
+    "provenance": {
+      "source": "curated",
+      "sourceId": "docs/claim-review.md (2026-12-22)",
+      "license": "original",
+      "retrievedAt": "2026-12-22"
+    }
   }
 ]

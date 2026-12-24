@@ -96,22 +96,6 @@
     }
   },
   {
-    "id": "krikorian-2010-blueberry-memory",
-    "title": "Blueberry supplementation improves memory in older adults",
-    "authors": "Krikorian R, Shidler MD, Nash TA, Kalt W, Vinqvist-Tymchuk MR, Shukitt-Hale B, et al.",
-    "journal": "J Agric Food Chem",
-    "year": 2010,
-    "pmid": "20047325",
-    "doi": "10.1021/jf9029332",
-    "studyType": "rct",
-    "provenance": {
-      "source": "curated",
-      "sourceId": "pubmed:20047325",
-      "license": "original",
-      "retrievedAt": "2026-11-28"
-    }
-  },
-  {
     "id": "travica-2020-blueberry-cognition",
     "title": "The effect of blueberry interventions on cognitive performance and mood: A systematic review of randomized controlled trials",
     "authors": "Travica N, D'Cunha NM, Naumovski N, Kent K, Mellor DD, Firth J, et al.",
@@ -139,22 +123,6 @@
     "provenance": {
       "source": "curated",
       "sourceId": "pubmed:34204250",
-      "license": "original",
-      "retrievedAt": "2026-11-28"
-    }
-  },
-  {
-    "id": "kalt-2008-anthocyanins-pig-brain",
-    "title": "Identification of anthocyanins in the liver, eye, and brain of blueberry-fed pigs",
-    "authors": "Kalt W, Blumberg JB, McDonald JE, Vinqvist-Tymchuk MR, Fillmore SA, Graf BA, et al.",
-    "journal": "J Agric Food Chem",
-    "year": 2008,
-    "pmid": "18211026",
-    "doi": "10.1021/jf071998l",
-    "studyType": "animal",
-    "provenance": {
-      "source": "curated",
-      "sourceId": "pubmed:18211026",
       "license": "original",
       "retrievedAt": "2026-11-28"
     }
@@ -251,38 +219,6 @@
     "provenance": {
       "source": "curated",
       "sourceId": "pubmed:34256014",
-      "license": "original",
-      "retrievedAt": "2026-11-28"
-    }
-  },
-  {
-    "id": "le-chatelier-2013-microbiome-richness",
-    "title": "Richness of human gut microbiome correlates with metabolic markers",
-    "authors": "Le Chatelier E, Nielsen T, Qin J, Prifti E, Hildebrand F, Falony G, et al.",
-    "journal": "Nature",
-    "year": 2013,
-    "pmid": "23985870",
-    "doi": "10.1038/nature12506",
-    "studyType": "cross-sectional",
-    "provenance": {
-      "source": "curated",
-      "sourceId": "pubmed:23985870",
-      "license": "original",
-      "retrievedAt": "2026-11-28"
-    }
-  },
-  {
-    "id": "egner-2001-chlorophyllin-aflatoxin",
-    "title": "Chlorophyllin intervention reduces aflatoxin-DNA adducts in individuals at high risk for liver cancer",
-    "authors": "Egner PA, Wang JB, Zhu YR, Zhang BC, Wu Y, Zhang QN, et al.",
-    "journal": "Proc Natl Acad Sci U S A",
-    "year": 2001,
-    "pmid": "11724948",
-    "doi": "10.1073/pnas.251536898",
-    "studyType": "rct",
-    "provenance": {
-      "source": "curated",
-      "sourceId": "pubmed:11724948",
       "license": "original",
       "retrievedAt": "2026-11-28"
     }
@@ -443,22 +379,6 @@
     "provenance": {
       "source": "curated",
       "sourceId": "pubmed:25215621",
-      "license": "original",
-      "retrievedAt": "2026-11-28"
-    }
-  },
-  {
-    "id": "howitz-2003-sirtuin-activators",
-    "title": "Small molecule activators of sirtuins extend Saccharomyces cerevisiae lifespan",
-    "authors": "Howitz KT, Bitterman KJ, Cohen HY, Lamming DW, Lavu S, Wood JG, et al.",
-    "journal": "Nature",
-    "year": 2003,
-    "pmid": "12939617",
-    "doi": "10.1038/nature01960",
-    "studyType": "in-vitro",
-    "provenance": {
-      "source": "curated",
-      "sourceId": "pubmed:12939617",
       "license": "original",
       "retrievedAt": "2026-11-28"
     }
@@ -639,22 +559,6 @@
     }
   },
   {
-    "id": "zhu-2017-cinnamaldehyde-diabetes",
-    "title": "Cinnamaldehyde in diabetes: A review of pharmacology, pharmacokinetics and safety",
-    "authors": "Zhu R, Liu H, Liu C, Wang L, Ma R, Chen B, et al.",
-    "journal": "Pharmacol Res",
-    "year": 2017,
-    "pmid": "28559210",
-    "doi": "10.1016/j.phrs.2017.05.019",
-    "studyType": "review",
-    "provenance": {
-      "source": "curated",
-      "sourceId": "pubmed:28559210",
-      "license": "original",
-      "retrievedAt": "2026-11-28"
-    }
-  },
-  {
     "id": "yang-2005-curcumin-amyloid",
     "title": "Curcumin inhibits formation of amyloid beta oligomers and fibrils, binds plaques, and reduces amyloid in vivo",
     "authors": "Yang F, Lim GP, Begum AN, Ubeda OJ, Simmons MR, Ambegaokar SS, et al.",
@@ -748,6 +652,38 @@
       "sourceId": "pubmed:17213230",
       "license": "original",
       "retrievedAt": "2026-11-28"
+    }
+  },
+  {
+    "id": "you-2006-shandong-lesions",
+    "title": "Randomized double-blind factorial trial of three treatments to reduce the prevalence of precancerous gastric lesions",
+    "authors": "You WC, Brown LM, Zhang L, Li JY, Jin ML, Chang YS, et al.",
+    "journal": "J Natl Cancer Inst",
+    "year": 2006,
+    "pmid": "16849680",
+    "doi": "10.1093/jnci/djj264",
+    "studyType": "rct",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:16849680",
+      "license": "original",
+      "retrievedAt": "2026-12-22"
+    }
+  },
+  {
+    "id": "chew-2015-lutein-cognition",
+    "title": "Effect of Omega-3 Fatty Acids, Lutein/Zeaxanthin, or Other Nutrient Supplementation on Cognitive Function: The AREDS2 Randomized Clinical Trial",
+    "authors": "Chew EY, Clemons TE, Agrón E, Launer LJ, Grodstein F, Bernstein PS",
+    "journal": "JAMA",
+    "year": 2015,
+    "pmid": "26305649",
+    "doi": "10.1001/jama.2015.9677",
+    "studyType": "rct",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "pubmed:26305649",
+      "license": "original",
+      "retrievedAt": "2026-12-24"
     }
   }
 ]

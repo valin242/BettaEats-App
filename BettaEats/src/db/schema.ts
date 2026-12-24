@@ -131,6 +131,8 @@ const ClaimBase = {
   /** Short lead-in for list rows, e.g. "Arterial protection". */
   headline: Text.optional(),
   statement: Text,
+  /** `statement` in everyday words. It must not claim more than the statement and its sources do. */
+  summary: Text.optional(),
   provenance: Provenance,
 };
 
@@ -162,6 +164,8 @@ const PrepBase = {
   id: Id,
   subject: ContainerRef,
   text: Text,
+  /** `text` in everyday words. */
+  summary: Text.optional(),
   provenance: Provenance,
 };
 
