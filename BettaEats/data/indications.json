@@ -24,6 +24,7 @@
     ],
     "systemId": "colon",
     "parentId": "cancer",
+    "plainName": "Bowel cancer",
     "provenance": {
       "source": "curated",
       "sourceId": "phase-1 migration",
@@ -39,6 +40,7 @@
       "Stomach cancer"
     ],
     "parentId": "cancer",
+    "plainName": "Stomach cancer",
     "provenance": {
       "source": "curated",
       "sourceId": "phase-1 migration",
@@ -55,6 +57,7 @@
       "Hardening of the arteries"
     ],
     "systemId": "heart",
+    "plainName": "Clogged arteries",
     "provenance": {
       "source": "curated",
       "sourceId": "phase-1 migration",
@@ -87,6 +90,7 @@
       "Hypercholesterolemia"
     ],
     "systemId": "heart",
+    "plainName": "High “bad” cholesterol",
     "provenance": {
       "source": "curated",
       "sourceId": "phase-1 migration",
@@ -103,6 +107,7 @@
       "Brain aging"
     ],
     "systemId": "brain",
+    "plainName": "Memory and thinking decline",
     "provenance": {
       "source": "curated",
       "sourceId": "phase-1 migration",
@@ -149,6 +154,7 @@
     "aliases": [
       "Inflammation"
     ],
+    "plainName": "Long-term inflammation",
     "provenance": {
       "source": "curated",
       "sourceId": "phase-1 migration",
@@ -165,11 +171,27 @@
       "Gut health"
     ],
     "systemId": "colon",
+    "plainName": "Healthy gut bacteria",
     "provenance": {
       "source": "curated",
       "sourceId": "phase-1 migration",
       "license": "original",
       "retrievedAt": "2026-09-29"
+    }
+  },
+  {
+    "id": "medicine-interactions",
+    "name": "Medicine interactions",
+    "kind": "condition",
+    "aliases": [
+      "Drug interactions",
+      "Food and drug interactions"
+    ],
+    "provenance": {
+      "source": "curated",
+      "sourceId": "docs/claim-review.md (2026-12-22)",
+      "license": "original",
+      "retrievedAt": "2026-12-22"
     }
   }
 ]

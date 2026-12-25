@@ -1,12 +1,14 @@
 import { router } from 'expo-router';
 import { useMemo } from 'react';
-import { ScrollView, StyleSheet, Text, View } from 'react-native';
+import { StyleSheet, Text, View } from 'react-native';
 
-import GroupCard from '@/components/cards/GroupCard';
+import GroupBento from '@/components/cards/GroupBento';
 import SystemCard from '@/components/cards/SystemCard';
 import AppBar from '@/components/ui/AppBar';
 import Btn from '@/components/ui/Btn';
-import { Colors, FontFamily, Spacing } from '@/constants/tokens';
+import Icon from '@/components/ui/Icon';
+import Screen from '@/components/ui/Screen';
+import { Colors, FontFamily, Radii, Spacing } from '@/constants/tokens';
 import { useAppContext } from '@/context/AppContext';
 import { getGroup, getSystem } from '@/db';
 import type { BodySystem, FoodGroup } from '@/db/schema';
@@ -35,46 +37,33 @@ export default function SavedScreen() {
   );
 
   const total = savedGroups.length + savedSystems.length;
-  const openGroup = (group: FoodGroup) => router.push(`/group/${group.id}`);
 
   return (
     <View style={styles.container}>
       <AppBar
-        eyebrow="Saved"
-        title="Your references"
+        title="Saved"
         sub={total === 0 ? 'Nothing saved yet' : `${total} saved entr${total === 1 ? 'y' : 'ies'}`}
       />
-      <ScrollView
-        style={styles.scroll}
-        contentContainerStyle={styles.content}
-        showsVerticalScrollIndicator={false}
-      >
+      <Screen>
         {total === 0 ? (
           <View style={styles.empty}>
-            <Text style={styles.emptyEmoji}>🔖</Text>
-            <Text style={styles.emptyTitle}>Nothing saved yet</Text>
+            <Icon name="saved" size={40} />
             <Text style={styles.emptyBody}>
               Tap “Save” on any food group or body system to keep it here for quick reference.
             </Text>
-            <View style={styles.emptyCta}>
-              <Btn onPress={() => router.push('/(tabs)/browse')}>Browse foods</Btn>
-            </View>
+            <Btn onPress={() => router.push('/(tabs)/browse')}>Browse foods</Btn>
           </View>
         ) : (
           <>
             {savedGroups.length > 0 && (
               <>
-                <Text style={styles.sectionLabel}>Foods</Text>
-                {savedGroups.map((g) => (
-                  <GroupCard key={g.id} group={g} onPress={openGroup} />
-                ))}
+                <Text style={styles.heading}>Foods</Text>
+                <GroupBento groups={savedGroups} />
               </>
             )}
             {savedSystems.length > 0 && (
               <>
-                <Text style={[styles.sectionLabel, savedGroups.length > 0 && { marginTop: Spacing.sp4 }]}>
-                  Body systems
-                </Text>
+                <Text style={styles.heading}>Body systems</Text>
                 {savedSystems.map((o) => (
                   <SystemCard key={o.id} system={o} />
                 ))}
@@ -82,7 +71,7 @@ export default function SavedScreen() {
             )}
           </>
         )}
-      </ScrollView>
+      </Screen>
     </View>
   );
 }
@@ -92,46 +81,25 @@ const styles = StyleSheet.create({
     flex: 1,
     backgroundColor: Colors.bg,
   },
-  scroll: {
-    flex: 1,
-  },
-  content: {
-    paddingHorizontal: Spacing.sp4,
-    paddingTop: Spacing.sp4,
-    paddingBottom: 100,
-  },
-  sectionLabel: {
-    fontSize: 10,
-    fontFamily: FontFamily.uiBold,
-    letterSpacing: 1,
-    textTransform: 'uppercase',
-    color: Colors.fg4,
-    marginBottom: 6,
+  heading: {
+    fontFamily: FontFamily.display,
+    fontSize: 20,
+    color: Colors.fg1,
   },
   empty: {
+    backgroundColor: Colors.bgElev,
+    borderRadius: Radii.tile,
     paddingVertical: Spacing.sp9,
+    paddingHorizontal: Spacing.sp6,
     alignItems: 'center',
-  },
-  emptyEmoji: {
-    fontSize: 34,
-    lineHeight: 40,
-  },
-  emptyTitle: {
-    fontFamily: FontFamily.display,
-    fontSize: 18,
-    color: Colors.fg1,
-    marginTop: Spacing.sp2,
+    gap: Spacing.sp4,
   },
   emptyBody: {
     fontFamily: FontFamily.ui,
-    fontSize: 13,
-    color: Colors.fg4,
+    fontSize: 14,
+    color: Colors.fg3,
     textAlign: 'center',
-    lineHeight: 20,
-    marginTop: 6,
+    lineHeight: 21,
     maxWidth: 280,
-  },
-  emptyCta: {
-    marginTop: Spacing.sp5,
   },
 });

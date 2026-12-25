@@ -1,45 +1,64 @@
 [
   {
     "id": "cruciferous-nrf2-activation",
-    "status": "unverified",
+    "status": "verified",
+    "evidenceLevel": "emerging",
+    "intent": "prevention",
     "subjects": [
       {
         "kind": "group",
         "id": "cruciferous"
+      },
+      {
+        "kind": "compound",
+        "id": "sulforaphane"
       }
     ],
     "indicationId": "cancer",
     "direction": "protective",
-    "statement": "Activate Nrf2 — the master antioxidant gene switch — upregulating 200+ protective proteins.",
+    "statement": "In a 12-week randomised trial in China, a broccoli sprout drink increased how much of two air pollutants, benzene and acrolein, people excreted in detoxified form. The dose was higher than people normally get from broccoli. No disease outcome was measured.",
+    "summary": "In one trial, a strong broccoli sprout drink helped the body get rid of some air pollutants. The dose was more than people normally get from food, and the trial did not test whether this prevents illness.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[cruciferous].benefits[0]",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "egner-2014-broccoli-sprout-detox"
+    ]
   },
   {
     "id": "cruciferous-cyp1a2-inhibition",
-    "status": "unverified",
+    "status": "verified",
+    "evidenceLevel": "emerging",
+    "intent": "prevention",
     "subjects": [
       {
         "kind": "group",
         "id": "cruciferous"
       }
     ],
-    "indicationId": "cancer",
-    "direction": "protective",
-    "statement": "Inhibit CYP1A2 enzymes that convert carcinogens (HAAs, PAHs) into DNA-damaging forms.",
+    "indicationId": "medicine-interactions",
+    "direction": "context-dependent",
+    "statement": "In healthy volunteers, diets rich in cruciferous vegetables raised the activity of the liver enzyme CYP1A2 by about 20–40%, which could change how some medicines are processed. In one of the trials, people ate several hundred grams a day.",
+    "summary": "Eating a lot of cabbage-family vegetables can speed up a liver enzyme that breaks down some medicines. How much this matters is unclear. If you take regular medicines, ask a pharmacist before changing your diet a lot.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[cruciferous].benefits[1]",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "eagles-2020-cruciferous-drug-metabolism",
+      "peterson-2009-cyp1a2-feeding-trial"
+    ]
   },
   {
     "id": "cruciferous-gst-induction",
-    "status": "unverified",
+    "status": "verified",
+    "evidenceLevel": "emerging",
+    "intent": "prevention",
     "subjects": [
       {
         "kind": "group",
@@ -48,25 +67,53 @@
     ],
     "indicationId": "cancer",
     "direction": "protective",
-    "statement": "Induce glutathione S-transferase (GST), which detoxifies reactive carcinogen metabolites.",
+    "statement": "In diet trials, eating cruciferous vegetables raised the activity of glutathione S-transferase-alpha, an enzyme that helps clear reactive chemicals, by about 15–35%.",
+    "summary": "Eating cabbage-family vegetables boosts one of the body’s clean-up enzymes. Whether that prevents disease has not been shown.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[cruciferous].benefits[2]",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "eagles-2020-cruciferous-drug-metabolism"
+    ]
+  },
+  {
+    "id": "cruciferous-colorectal-cancer",
+    "status": "verified",
+    "evidenceLevel": "correlational",
+    "intent": "prevention",
+    "subjects": [
+      {
+        "kind": "group",
+        "id": "cruciferous"
+      }
+    ],
+    "indicationId": "colorectal-cancer",
+    "direction": "protective",
+    "statement": "Higher intake of cruciferous vegetables is associated with lower colorectal cancer risk, but mostly in case-control studies, which are more prone to bias. In prospective studies the link was small and borderline.",
+    "summary": "Some studies find that people who eat more cabbage-family vegetables get bowel cancer less often. The stronger studies found only a small, uncertain difference.",
+    "effectSize": "RR 0.93 in prospective studies (95% CI 0.87 to 1.00)",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "docs/claim-review.md (2026-12-22)",
+      "license": "original",
+      "retrievedAt": "2026-12-22"
+    },
+    "citationIds": [
+      "wu-2013-cruciferous-crc"
+    ]
   },
   {
     "id": "allium-phase-2-enzymes",
-    "status": "unverified",
+    "status": "verified",
+    "evidenceLevel": "preclinical",
+    "intent": "prevention",
     "subjects": [
       {
         "kind": "group",
         "id": "allium"
-      },
-      {
-        "kind": "compound",
-        "id": "allicin"
       },
       {
         "kind": "compound",
@@ -75,17 +122,24 @@
     ],
     "indicationId": "cancer",
     "direction": "protective",
-    "statement": "Allicin and organosulfur compounds induce GST and Phase II detox enzymes in liver and colon.",
+    "statement": "In rats, some sulfur compounds from garlic and onions increased the activity of the detox enzymes glutathione transferase and quinone reductase. For one of them, diallyl sulfide, effects were seen at doses far above normal human intake.",
+    "summary": "In rat studies, some garlic and onion compounds boosted the body’s clean-up enzymes. This has not been shown in people.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[allium].benefits[0]",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "munday-2001-allium-phase-2",
+      "yang-2001-diallyl-sulfide"
+    ]
   },
   {
     "id": "allium-quercetin-cyp1",
-    "status": "unverified",
+    "status": "verified",
+    "evidenceLevel": "preclinical",
+    "intent": "prevention",
     "subjects": [
       {
         "kind": "group",
@@ -98,17 +152,23 @@
     ],
     "indicationId": "cancer",
     "direction": "protective",
-    "statement": "Quercetin inhibits CYP1B1 and CYP1A2, blocking metabolic activation of carcinogens.",
+    "statement": "In test-tube studies, quercetin inhibited the human enzymes CYP1B1, CYP1A1 and CYP1A2, which can activate some carcinogens.",
+    "summary": "In test tubes, a compound also found in onions slowed enzymes that activate some cancer-causing chemicals. Not shown in people.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[allium].benefits[1]",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "chang-2006-quercetin-cyp1b1"
+    ]
   },
   {
-    "id": "allium-h-pylori",
-    "status": "unverified",
+    "id": "allium-gastric-cancer",
+    "status": "verified",
+    "evidenceLevel": "mixed",
+    "intent": "prevention",
     "subjects": [
       {
         "kind": "group",
@@ -117,44 +177,33 @@
     ],
     "indicationId": "gastric-cancer",
     "direction": "protective",
-    "statement": "Reduces H. pylori colonization linked to gastric cancer.",
+    "statement": "High allium intake is associated with lower stomach cancer risk, mainly in case-control studies; cohort studies found no link. In a randomised trial, seven years of garlic supplements did not significantly reduce new cases. Deaths from stomach cancer were lower after long follow-up, but that result was borderline.",
+    "summary": "Studies disagree on whether garlic and onions protect against stomach cancer. A large trial of garlic pills did not lower the number of cases.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[allium].benefits[2]",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "turati-2015-allium-gastric-cancer",
+      "li-2019-shandong-trial",
+      "you-2006-shandong-lesions"
+    ]
   },
   {
-    "id": "berry-resveratrol-sirt1",
-    "status": "unverified",
+    "id": "berry-anthocyanins-memory",
+    "status": "verified",
+    "evidenceLevel": "emerging",
+    "intent": "prevention",
     "subjects": [
       {
         "kind": "group",
         "id": "berry"
       },
       {
-        "kind": "compound",
-        "id": "resveratrol"
-      }
-    ],
-    "indicationId": "cancer",
-    "direction": "protective",
-    "statement": "Resveratrol activates SIRT1, a deacetylase that coordinates DNA repair.",
-    "provenance": {
-      "source": "prototype",
-      "sourceId": "src/constants/data.ts@06ac4e5#FOODS[berry].benefits[0]",
-      "license": "original",
-      "retrievedAt": "2026-09-29"
-    }
-  },
-  {
-    "id": "berry-anthocyanins-neuroinflammation",
-    "status": "unverified",
-    "subjects": [
-      {
-        "kind": "group",
-        "id": "berry"
+        "kind": "food",
+        "id": "blueberries"
       },
       {
         "kind": "compound",
@@ -163,17 +212,25 @@
     ],
     "indicationId": "cognitive-decline",
     "direction": "protective",
-    "statement": "Anthocyanins cross the blood-brain barrier, reducing neuroinflammation.",
+    "headline": "Memory",
+    "statement": "Trials of blueberry and other berry anthocyanin products have improved some memory test scores, but they are small and vary widely. Whether they slow cognitive decline is unknown.",
+    "summary": "Berries may improve some memory test scores. The studies are small, and nobody knows yet if berries prevent memory loss.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[berry].benefits[1]",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "ahles-2021-berry-anthocyanins",
+      "travica-2020-blueberry-cognition"
+    ]
   },
   {
     "id": "berry-ellagic-acid-carcinogens",
-    "status": "unverified",
+    "status": "verified",
+    "evidenceLevel": "preclinical",
+    "intent": "prevention",
     "subjects": [
       {
         "kind": "group",
@@ -186,17 +243,23 @@
     ],
     "indicationId": "cancer",
     "direction": "protective",
-    "statement": "Ellagic acid inhibits Phase I carcinogen activation and induces apoptosis.",
+    "statement": "In animal studies, ellagic acid, a compound in some berries, reduced cancers caused by chemicals.",
+    "summary": "In animal studies, a compound in some berries reduced tumours caused by chemicals. Not shown in people.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[berry].benefits[2]",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "stoner-1995-polyphenol-chemoprevention"
+    ]
   },
   {
     "id": "leafy-chlorophyll-carcinogen-binding",
-    "status": "unverified",
+    "status": "verified",
+    "evidenceLevel": "preclinical",
+    "intent": "prevention",
     "subjects": [
       {
         "kind": "group",
@@ -205,234 +268,45 @@
       {
         "kind": "compound",
         "id": "chlorophyll"
+      },
+      {
+        "kind": "food",
+        "id": "spinach"
+      },
+      {
+        "kind": "food",
+        "id": "kale"
+      },
+      {
+        "kind": "food",
+        "id": "arugula"
       }
     ],
-    "indicationId": "colorectal-cancer",
+    "indicationId": "cancer",
     "direction": "protective",
-    "statement": "Chlorophyll physically complexes with PAHs and HAAs in the gut, blocking absorption.",
+    "headline": "Carcinogen binding",
+    "statement": "In test-tube studies, chlorophyllin, a man-made form of chlorophyll, bound heterocyclic amines, mutagens found in some cooked foods. Natural chlorophyll was the weakest of the compounds compared. This has not been shown in the human gut.",
+    "summary": "In test tubes, a man-made version of the green pigment in leaves stuck to some cancer-causing chemicals found in cooked food. The natural pigment worked less well. Not shown in people.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[leafy].benefits[0]",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "dashwood-1996-chlorophyll-haa"
+    ]
   },
   {
     "id": "leafy-nitrates-blood-pressure",
-    "status": "unverified",
+    "status": "verified",
+    "evidenceLevel": "emerging",
+    "intent": "prevention",
     "subjects": [
       {
         "kind": "group",
         "id": "leafy"
       },
-      {
-        "kind": "compound",
-        "id": "nitrates"
-      }
-    ],
-    "indicationId": "hypertension",
-    "direction": "protective",
-    "statement": "Nitrates convert to nitric oxide, improving vascular tone and reducing blood pressure.",
-    "provenance": {
-      "source": "prototype",
-      "sourceId": "src/constants/data.ts@06ac4e5#FOODS[leafy].benefits[1]",
-      "license": "original",
-      "retrievedAt": "2026-09-29"
-    }
-  },
-  {
-    "id": "leafy-lutein-neuroprotection",
-    "status": "unverified",
-    "subjects": [
-      {
-        "kind": "group",
-        "id": "leafy"
-      },
-      {
-        "kind": "compound",
-        "id": "lutein"
-      }
-    ],
-    "indicationId": "cognitive-decline",
-    "direction": "protective",
-    "statement": "Lutein accumulates in the brain, providing neuroprotection.",
-    "provenance": {
-      "source": "prototype",
-      "sourceId": "src/constants/data.ts@06ac4e5#FOODS[leafy].benefits[2]",
-      "license": "original",
-      "retrievedAt": "2026-09-29"
-    }
-  },
-  {
-    "id": "tea-egcg-multi-target",
-    "status": "unverified",
-    "subjects": [
-      {
-        "kind": "group",
-        "id": "tea"
-      },
-      {
-        "kind": "compound",
-        "id": "egcg"
-      }
-    ],
-    "indicationId": "cancer",
-    "direction": "protective",
-    "statement": "EGCG inhibits VEGF, NF-κB, and DNMT — a rare multi-target mechanism.",
-    "provenance": {
-      "source": "prototype",
-      "sourceId": "src/constants/data.ts@06ac4e5#FOODS[tea].benefits[0]",
-      "license": "original",
-      "retrievedAt": "2026-09-29"
-    }
-  },
-  {
-    "id": "tea-dnmt-tumor-suppressors",
-    "status": "unverified",
-    "subjects": [
-      {
-        "kind": "group",
-        "id": "tea"
-      }
-    ],
-    "indicationId": "cancer",
-    "direction": "protective",
-    "statement": "Reactivates silenced tumor suppressor genes through DNMT inhibition.",
-    "provenance": {
-      "source": "prototype",
-      "sourceId": "src/constants/data.ts@06ac4e5#FOODS[tea].benefits[1]",
-      "license": "original",
-      "retrievedAt": "2026-09-29"
-    }
-  },
-  {
-    "id": "tea-chlorogenic-acid-t2d",
-    "status": "unverified",
-    "subjects": [
-      {
-        "kind": "group",
-        "id": "tea"
-      },
-      {
-        "kind": "compound",
-        "id": "chlorogenic-acid"
-      }
-    ],
-    "indicationId": "type-2-diabetes",
-    "direction": "protective",
-    "statement": "Chlorogenic acid is associated with 25–30% reduced T2D risk in meta-analyses.",
-    "provenance": {
-      "source": "prototype",
-      "sourceId": "src/constants/data.ts@06ac4e5#FOODS[tea].benefits[2]",
-      "license": "original",
-      "retrievedAt": "2026-09-29"
-    }
-  },
-  {
-    "id": "spice-curcumin-nf-kb",
-    "status": "unverified",
-    "subjects": [
-      {
-        "kind": "group",
-        "id": "spice"
-      },
-      {
-        "kind": "compound",
-        "id": "curcumin"
-      }
-    ],
-    "indicationId": "chronic-inflammation",
-    "direction": "protective",
-    "statement": "Curcumin activates Nrf2 and inhibits NF-κB; bioavailability is low without piperine.",
-    "provenance": {
-      "source": "prototype",
-      "sourceId": "src/constants/data.ts@06ac4e5#FOODS[spice].benefits[0]",
-      "license": "original",
-      "retrievedAt": "2026-09-29"
-    }
-  },
-  {
-    "id": "spice-gingerols-cox-2",
-    "status": "unverified",
-    "subjects": [
-      {
-        "kind": "group",
-        "id": "spice"
-      },
-      {
-        "kind": "compound",
-        "id": "gingerols"
-      }
-    ],
-    "indicationId": "chronic-inflammation",
-    "direction": "protective",
-    "statement": "Gingerols inhibit 5-LOX and COX-2, reducing prostaglandin production.",
-    "provenance": {
-      "source": "prototype",
-      "sourceId": "src/constants/data.ts@06ac4e5#FOODS[spice].benefits[1]",
-      "license": "original",
-      "retrievedAt": "2026-09-29"
-    }
-  },
-  {
-    "id": "spice-cinnamaldehyde-ampk",
-    "status": "unverified",
-    "subjects": [
-      {
-        "kind": "group",
-        "id": "spice"
-      },
-      {
-        "kind": "compound",
-        "id": "cinnamaldehyde"
-      }
-    ],
-    "indicationId": "type-2-diabetes",
-    "direction": "protective",
-    "statement": "Cinnamaldehyde activates AMPK, improving insulin signaling.",
-    "provenance": {
-      "source": "prototype",
-      "sourceId": "src/constants/data.ts@06ac4e5#FOODS[spice].benefits[2]",
-      "license": "original",
-      "retrievedAt": "2026-09-29"
-    }
-  },
-  {
-    "id": "heart-arterial-protection",
-    "status": "unverified",
-    "subjects": [
-      {
-        "kind": "food",
-        "id": "olive-oil"
-      },
-      {
-        "kind": "food",
-        "id": "red-grapes"
-      },
-      {
-        "kind": "group",
-        "id": "berry"
-      },
-      {
-        "kind": "compound",
-        "id": "resveratrol"
-      }
-    ],
-    "indicationId": "atherosclerosis",
-    "direction": "protective",
-    "headline": "Arterial Protection",
-    "statement": "Oleocanthal and resveratrol inhibit COX enzymes and reduce LDL oxidation — the key trigger of plaque formation.",
-    "provenance": {
-      "source": "prototype",
-      "sourceId": "src/constants/data.ts@06ac4e5#ORGANS[heart].cards[0]",
-      "license": "original",
-      "retrievedAt": "2026-09-29"
-    }
-  },
-  {
-    "id": "heart-blood-pressure",
-    "status": "unverified",
-    "subjects": [
       {
         "kind": "food",
         "id": "spinach"
@@ -452,134 +326,29 @@
     ],
     "indicationId": "hypertension",
     "direction": "protective",
-    "headline": "Blood Pressure Regulation",
-    "statement": "Dietary nitrates in leafy greens convert to nitric oxide, relaxing vascular smooth muscle. 5–10 mmHg systolic reductions in trials.",
+    "headline": "Blood pressure",
+    "statement": "In short trials, dietary nitrate, taken as beetroot juice or nitrate supplements, lowered resting systolic blood pressure by about 4 mmHg. Three trials that measured blood pressure over 24 hours did not confirm the drop. Leafy greens are rich in nitrate but were not what was tested.",
+    "summary": "Nitrate, found in leafy greens and beetroot, may lower blood pressure a little. The studies were short, used beetroot juice or supplements rather than greens, and did not all agree.",
+    "effectSize": "−4.4 mmHg resting systolic (95% CI −5.9 to −2.8)",
     "provenance": {
       "source": "prototype",
-      "sourceId": "src/constants/data.ts@06ac4e5#ORGANS[heart].cards[1]",
+      "sourceId": "src/constants/data.ts@06ac4e5#FOODS[leafy].benefits[1]",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "siervo-2013-nitrate-bp"
+    ]
   },
   {
-    "id": "heart-cholesterol",
-    "status": "unverified",
+    "id": "leafy-lutein-neuroprotection",
+    "status": "verified",
+    "evidenceLevel": "mixed",
+    "intent": "prevention",
     "subjects": [
-      {
-        "kind": "food",
-        "id": "oats"
-      },
-      {
-        "kind": "food",
-        "id": "barley"
-      },
-      {
-        "kind": "food",
-        "id": "garlic"
-      },
       {
         "kind": "group",
-        "id": "legume"
-      }
-    ],
-    "indicationId": "high-ldl-cholesterol",
-    "direction": "protective",
-    "headline": "Cholesterol Management",
-    "statement": "Beta-glucan in oats binds bile acids and prevents cholesterol reabsorption. Garlic inhibits HMG-CoA reductase.",
-    "provenance": {
-      "source": "prototype",
-      "sourceId": "src/constants/data.ts@06ac4e5#ORGANS[heart].cards[2]",
-      "license": "original",
-      "retrievedAt": "2026-09-29"
-    }
-  },
-  {
-    "id": "brain-neuroinflammation",
-    "status": "unverified",
-    "subjects": [
-      {
-        "kind": "food",
-        "id": "blueberries"
-      },
-      {
-        "kind": "food",
-        "id": "blackberries"
-      },
-      {
-        "kind": "food",
-        "id": "strawberries"
-      },
-      {
-        "kind": "compound",
-        "id": "anthocyanins"
-      }
-    ],
-    "indicationId": "cognitive-decline",
-    "direction": "protective",
-    "headline": "Neuroinflammation Reduction",
-    "statement": "Anthocyanins from blueberries cross the blood-brain barrier, quenching ROS in neural tissue. Trials show measurable memory improvements in older adults.",
-    "provenance": {
-      "source": "prototype",
-      "sourceId": "src/constants/data.ts@06ac4e5#ORGANS[brain].cards[0]",
-      "license": "original",
-      "retrievedAt": "2026-09-29"
-    }
-  },
-  {
-    "id": "brain-amyloid-tau",
-    "status": "unverified",
-    "subjects": [
-      {
-        "kind": "food",
-        "id": "turmeric"
-      },
-      {
-        "kind": "food",
-        "id": "green-tea"
-      },
-      {
-        "kind": "food",
-        "id": "rosemary"
-      },
-      {
-        "kind": "compound",
-        "id": "curcumin"
-      },
-      {
-        "kind": "compound",
-        "id": "egcg"
-      },
-      {
-        "kind": "compound",
-        "id": "carnosic-acid"
-      }
-    ],
-    "indicationId": "alzheimers-disease",
-    "direction": "protective",
-    "headline": "Amyloid & Tau Protection",
-    "statement": "Curcumin, EGCG, and carnosic acid inhibit amyloid-beta aggregation and tau phosphorylation in preclinical models.",
-    "provenance": {
-      "source": "prototype",
-      "sourceId": "src/constants/data.ts@06ac4e5#ORGANS[brain].cards[1]",
-      "license": "original",
-      "retrievedAt": "2026-09-29"
-    }
-  },
-  {
-    "id": "brain-cognitive-reserve",
-    "status": "unverified",
-    "subjects": [
-      {
-        "kind": "food",
-        "id": "kale"
-      },
-      {
-        "kind": "food",
-        "id": "spinach"
-      },
-      {
-        "kind": "food",
-        "id": "eggs"
+        "id": "leafy"
       },
       {
         "kind": "compound",
@@ -588,18 +357,460 @@
     ],
     "indicationId": "cognitive-decline",
     "direction": "protective",
-    "headline": "Cognitive Reserve",
-    "statement": "Lutein from leafy greens accumulates in the hippocampus. 1 serving/day is associated with brains 11 years younger (Rush Memory Study).",
+    "statement": "Lutein is found in the brain, and in very old adults higher levels went with better cognition. Supplement trials have not shown a clear benefit: a large five-year trial found no effect on cognitive decline, and a 44-person trial found no significant gain in word learning.",
+    "summary": "Lutein, a pigment in leafy greens, is linked to better thinking in old age. But a large trial of lutein pills found no effect on memory and thinking.",
+    "provenance": {
+      "source": "prototype",
+      "sourceId": "src/constants/data.ts@06ac4e5#FOODS[leafy].benefits[2]",
+      "license": "original",
+      "retrievedAt": "2026-09-29"
+    },
+    "citationIds": [
+      "johnson-2013-carotenoids-centenarians",
+      "lindbergh-2018-lutein-brain",
+      "chew-2015-lutein-cognition"
+    ]
+  },
+  {
+    "id": "tea-egcg-lab",
+    "status": "verified",
+    "evidenceLevel": "preclinical",
+    "intent": "prevention",
+    "subjects": [
+      {
+        "kind": "group",
+        "id": "tea"
+      },
+      {
+        "kind": "compound",
+        "id": "egcg"
+      }
+    ],
+    "indicationId": "cancer",
+    "direction": "protective",
+    "statement": "In cancer cells grown in the lab, EGCG, the main catechin in green tea, inhibited DNMT and reactivated some silenced genes. The concentrations used may be far higher than the body reaches.",
+    "summary": "In lab studies, a green tea compound acted on cancer cells, often at levels higher than the body likely reaches. Not shown in people.",
+    "provenance": {
+      "source": "prototype",
+      "sourceId": "src/constants/data.ts@06ac4e5#FOODS[tea].benefits[0]",
+      "license": "original",
+      "retrievedAt": "2026-09-29"
+    },
+    "citationIds": [
+      "fang-2003-egcg-dnmt",
+      "yang-2006-tea-polyphenol-targets"
+    ]
+  },
+  {
+    "id": "tea-green-tea-cancer",
+    "status": "verified",
+    "evidenceLevel": "mixed",
+    "intent": "prevention",
+    "subjects": [
+      {
+        "kind": "food",
+        "id": "green-tea"
+      }
+    ],
+    "indicationId": "cancer",
+    "direction": "protective",
+    "statement": "A Cochrane review found inconsistent evidence that green tea prevents cancer. Cancer deaths did not differ by intake. Green tea extract supplements caused side effects, including raised liver enzymes.",
+    "summary": "It is not clear that green tea prevents cancer. Green tea extract pills can cause side effects, including liver changes.",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "docs/claim-review.md (2026-12-22)",
+      "license": "original",
+      "retrievedAt": "2026-12-22"
+    },
+    "citationIds": [
+      "filippini-2020-green-tea-cancer"
+    ]
+  },
+  {
+    "id": "tea-type-2-diabetes",
+    "status": "verified",
+    "evidenceLevel": "correlational",
+    "intent": "prevention",
+    "subjects": [
+      {
+        "kind": "group",
+        "id": "tea"
+      }
+    ],
+    "indicationId": "type-2-diabetes",
+    "direction": "protective",
+    "statement": "Each two cups of tea a day is associated with about 5% lower risk of type 2 diabetes (cohort studies). In smaller sub-analyses the link was not seen in men, in Asian studies or for green tea.",
+    "summary": "People who drink more tea get type 2 diabetes slightly less often. That doesn’t prove tea is the reason.",
+    "effectSize": "4.6% lower risk per 2 cups a day (95% CI 0.9 to 8.1)",
+    "provenance": {
+      "source": "prototype",
+      "sourceId": "src/constants/data.ts@06ac4e5#FOODS[tea].benefits[2]",
+      "license": "original",
+      "retrievedAt": "2026-09-29"
+    },
+    "citationIds": [
+      "yang-2014-tea-t2d"
+    ]
+  },
+  {
+    "id": "coffee-type-2-diabetes",
+    "status": "verified",
+    "evidenceLevel": "correlational",
+    "intent": "prevention",
+    "subjects": [
+      {
+        "kind": "food",
+        "id": "coffee"
+      }
+    ],
+    "indicationId": "type-2-diabetes",
+    "direction": "protective",
+    "statement": "Each daily cup of coffee is associated with lower risk of type 2 diabetes, about 9% for caffeinated and 6% for decaf (cohort studies).",
+    "summary": "People who drink coffee, including decaf, get type 2 diabetes less often. That doesn’t prove coffee is the reason.",
+    "effectSize": "RR 0.91 per daily cup, caffeinated (95% CI 0.89 to 0.94)",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "docs/claim-review.md (2026-12-22)",
+      "license": "original",
+      "retrievedAt": "2026-12-22"
+    },
+    "citationIds": [
+      "ding-2014-coffee-t2d"
+    ]
+  },
+  {
+    "id": "spice-curcumin-nf-kb",
+    "status": "verified",
+    "evidenceLevel": "emerging",
+    "intent": "alleviation",
+    "subjects": [
+      {
+        "kind": "group",
+        "id": "spice"
+      },
+      {
+        "kind": "food",
+        "id": "turmeric"
+      },
+      {
+        "kind": "compound",
+        "id": "curcumin"
+      }
+    ],
+    "indicationId": "chronic-inflammation",
+    "direction": "protective",
+    "statement": "In randomised trials, turmeric or curcumin supplements lowered some blood markers of inflammation, including C-reactive protein. The body absorbs little curcumin on its own.",
+    "summary": "Turmeric supplements may lower signs of inflammation in the blood. The body absorbs little of its active compound.",
+    "effectSize": "CRP −0.58 mg/L (95% CI −0.74 to −0.41)",
+    "provenance": {
+      "source": "prototype",
+      "sourceId": "src/constants/data.ts@06ac4e5#FOODS[spice].benefits[0]",
+      "license": "original",
+      "retrievedAt": "2026-09-29"
+    },
+    "citationIds": [
+      "dehzad-2023-curcumin-inflammation",
+      "anand-2007-curcumin-bioavailability"
+    ]
+  },
+  {
+    "id": "spice-gingerols-cox-2",
+    "status": "verified",
+    "evidenceLevel": "emerging",
+    "intent": "alleviation",
+    "subjects": [
+      {
+        "kind": "group",
+        "id": "spice"
+      },
+      {
+        "kind": "food",
+        "id": "ginger"
+      }
+    ],
+    "indicationId": "chronic-inflammation",
+    "direction": "protective",
+    "statement": "In trials, ginger supplements lowered some blood markers of inflammation (CRP and TNF-α) but not IL-6. Results varied widely between studies.",
+    "summary": "Ginger supplements may lower some signs of inflammation in the blood, but results vary a lot.",
+    "provenance": {
+      "source": "prototype",
+      "sourceId": "src/constants/data.ts@06ac4e5#FOODS[spice].benefits[1]",
+      "license": "original",
+      "retrievedAt": "2026-09-29"
+    },
+    "citationIds": [
+      "morvaridzadeh-2020-ginger-inflammation"
+    ]
+  },
+  {
+    "id": "spice-cinnamon-blood-sugar",
+    "status": "verified",
+    "evidenceLevel": "mixed",
+    "intent": "alleviation",
+    "subjects": [
+      {
+        "kind": "group",
+        "id": "spice"
+      },
+      {
+        "kind": "food",
+        "id": "cinnamon"
+      }
+    ],
+    "indicationId": "type-2-diabetes",
+    "direction": "protective",
+    "statement": "In trials in people with type 2 diabetes, cinnamon lowered fasting blood glucose but not HbA1c, the measure of longer-term control. Results varied widely, and the fasting glucose effect may be overstated.",
+    "summary": "Cinnamon may lower morning blood sugar in type 2 diabetes, but not longer-term levels, and results are mixed.",
+    "effectSize": "Fasting glucose −24.6 mg/dL; HbA1c −0.16% (not significant)",
+    "provenance": {
+      "source": "prototype",
+      "sourceId": "src/constants/data.ts@06ac4e5#FOODS[spice].benefits[2]",
+      "license": "original",
+      "retrievedAt": "2026-09-29"
+    },
+    "citationIds": [
+      "allen-2013-cinnamon-t2d"
+    ]
+  },
+  {
+    "id": "heart-mediterranean-olive-oil",
+    "status": "verified",
+    "evidenceLevel": "emerging",
+    "intent": "prevention",
+    "subjects": [
+      {
+        "kind": "food",
+        "id": "olive-oil"
+      }
+    ],
+    "indicationId": "atherosclerosis",
+    "direction": "protective",
+    "headline": "Mediterranean diet",
+    "statement": "In a large Spanish trial of people at high risk, a Mediterranean diet with extra-virgin olive oil led to fewer major cardiovascular events (heart attack, stroke or cardiovascular death, counted together) than advice to eat less fat. Taken separately, only strokes fell significantly. The trial had randomisation problems and was re-analysed.",
+    "summary": "In people at high risk, a Mediterranean diet with extra-virgin olive oil led to fewer heart attacks, strokes and heart-related deaths, counted together. The clearest drop was in strokes. This tested the whole diet, not olive oil alone.",
+    "effectSize": "HR 0.69 (95% CI 0.53 to 0.91)",
+    "provenance": {
+      "source": "prototype",
+      "sourceId": "src/constants/data.ts@06ac4e5#ORGANS[heart].cards[0]",
+      "license": "original",
+      "retrievedAt": "2026-09-29"
+    },
+    "citationIds": [
+      "estruch-2018-predimed"
+    ]
+  },
+  {
+    "id": "olive-oil-oleocanthal",
+    "status": "verified",
+    "evidenceLevel": "preclinical",
+    "intent": "prevention",
+    "subjects": [
+      {
+        "kind": "food",
+        "id": "olive-oil"
+      }
+    ],
+    "indicationId": "chronic-inflammation",
+    "direction": "protective",
+    "headline": "Olive oil compound",
+    "statement": "In test-tube studies, oleocanthal from fresh extra-virgin olive oil inhibited the same COX enzymes as ibuprofen.",
+    "summary": "In lab tests, a compound in fresh extra-virgin olive oil acted a bit like ibuprofen. This does not show olive oil relieves pain or inflammation in people.",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "docs/claim-review.md (2026-12-22)",
+      "license": "original",
+      "retrievedAt": "2026-12-22"
+    },
+    "citationIds": [
+      "beauchamp-2005-oleocanthal"
+    ]
+  },
+  {
+    "id": "heart-oats-cholesterol",
+    "status": "verified",
+    "evidenceLevel": "well-established",
+    "intent": "alleviation",
+    "subjects": [
+      {
+        "kind": "food",
+        "id": "oats"
+      }
+    ],
+    "indicationId": "high-ldl-cholesterol",
+    "direction": "protective",
+    "headline": "Oats and cholesterol",
+    "statement": "At least 3 g a day of oat β-glucan lowers LDL cholesterol.",
+    "summary": "Eating enough oats lowers “bad” cholesterol a little.",
+    "effectSize": "LDL −0.25 mmol/L (95% CI −0.30 to −0.20)",
+    "provenance": {
+      "source": "prototype",
+      "sourceId": "src/constants/data.ts@06ac4e5#ORGANS[heart].cards[2]",
+      "license": "original",
+      "retrievedAt": "2026-09-29"
+    },
+    "citationIds": [
+      "whitehead-2014-oat-beta-glucan"
+    ]
+  },
+  {
+    "id": "heart-pulses-cholesterol",
+    "status": "verified",
+    "evidenceLevel": "emerging",
+    "intent": "alleviation",
+    "subjects": [
+      {
+        "kind": "group",
+        "id": "legume"
+      }
+    ],
+    "indicationId": "high-ldl-cholesterol",
+    "direction": "protective",
+    "headline": "Pulses and cholesterol",
+    "statement": "Diets with about a serving of pulses a day modestly lower LDL cholesterol.",
+    "summary": "A daily serving of beans, lentils, chickpeas or peas may lower “bad” cholesterol a little.",
+    "effectSize": "LDL −0.17 mmol/L (95% CI −0.25 to −0.09)",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "docs/claim-review.md (2026-12-22)",
+      "license": "original",
+      "retrievedAt": "2026-12-22"
+    },
+    "citationIds": [
+      "ha-2014-pulses-lipids"
+    ]
+  },
+  {
+    "id": "heart-garlic-cholesterol",
+    "status": "verified",
+    "evidenceLevel": "mixed",
+    "intent": "alleviation",
+    "subjects": [
+      {
+        "kind": "food",
+        "id": "garlic"
+      }
+    ],
+    "indicationId": "high-ldl-cholesterol",
+    "direction": "protective",
+    "headline": "Garlic and cholesterol",
+    "statement": "Garlic preparations taken for more than two months lowered cholesterol in people whose levels were raised. Earlier analyses reached conflicting results.",
+    "summary": "Garlic supplements may lower cholesterol a little if yours is high. Not all studies agree.",
+    "effectSize": "LDL about −9 mg/dL",
+    "provenance": {
+      "source": "curated",
+      "sourceId": "docs/claim-review.md (2026-12-22)",
+      "license": "original",
+      "retrievedAt": "2026-12-22"
+    },
+    "citationIds": [
+      "ried-2013-garlic-lipids"
+    ]
+  },
+  {
+    "id": "brain-curcumin-amyloid",
+    "status": "verified",
+    "evidenceLevel": "preclinical",
+    "intent": "prevention",
+    "subjects": [
+      {
+        "kind": "food",
+        "id": "turmeric"
+      },
+      {
+        "kind": "compound",
+        "id": "curcumin"
+      }
+    ],
+    "indicationId": "alzheimers-disease",
+    "direction": "protective",
+    "headline": "Amyloid in lab studies",
+    "statement": "Curcumin reduced amyloid-beta aggregation in test tubes and mice. In a small 24-week trial in people with Alzheimer’s disease, curcumin supplements showed no benefit.",
+    "summary": "In lab and mouse studies, a turmeric compound reduced protein clumps linked to Alzheimer’s. A small trial in people with the disease found no benefit.",
+    "provenance": {
+      "source": "prototype",
+      "sourceId": "src/constants/data.ts@06ac4e5#ORGANS[brain].cards[1]",
+      "license": "original",
+      "retrievedAt": "2026-09-29"
+    },
+    "citationIds": [
+      "yang-2005-curcumin-amyloid",
+      "ringman-2012-curcumin-alzheimers"
+    ]
+  },
+  {
+    "id": "leafy-greens-cognitive-decline",
+    "status": "verified",
+    "evidenceLevel": "correlational",
+    "intent": "prevention",
+    "subjects": [
+      {
+        "kind": "group",
+        "id": "leafy"
+      },
+      {
+        "kind": "food",
+        "id": "kale"
+      },
+      {
+        "kind": "food",
+        "id": "spinach"
+      }
+    ],
+    "indicationId": "cognitive-decline",
+    "direction": "protective",
+    "headline": "Slower decline",
+    "statement": "In a study of 960 older adults, those who ate about a serving of green leafy vegetables a day had slower cognitive decline than those who ate the least.",
+    "summary": "Older people who ate about one serving of leafy greens a day lost memory and thinking skills more slowly. This does not prove the greens are the reason.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#ORGANS[brain].cards[2]",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "morris-2018-leafy-greens-cognition"
+    ]
+  },
+  {
+    "id": "colon-fibre-cancer",
+    "status": "verified",
+    "evidenceLevel": "correlational",
+    "intent": "prevention",
+    "subjects": [
+      {
+        "kind": "group",
+        "id": "grain"
+      },
+      {
+        "kind": "food",
+        "id": "oats"
+      },
+      {
+        "kind": "food",
+        "id": "barley"
+      }
+    ],
+    "indicationId": "colorectal-cancer",
+    "direction": "protective",
+    "headline": "Fibre",
+    "statement": "Each extra 10 g of dietary fibre a day is associated with about 10% lower colorectal cancer risk, with the clearest link for cereal fibre and whole grains.",
+    "summary": "People who eat more fibre, especially from whole grains, get bowel cancer less often. That does not prove fibre is the only reason.",
+    "effectSize": "RR 0.90 per 10 g a day (95% CI 0.86 to 0.94)",
+    "provenance": {
+      "source": "prototype",
+      "sourceId": "src/constants/data.ts@06ac4e5#ORGANS[colon].cards[0]",
+      "license": "original",
+      "retrievedAt": "2026-09-29"
+    },
+    "citationIds": [
+      "aune-2011-fibre-crc"
+    ]
   },
   {
     "id": "colon-butyrate",
-    "status": "unverified",
+    "status": "verified",
+    "evidenceLevel": "preclinical",
+    "intent": "prevention",
     "subjects": [
       {
         "kind": "food",
@@ -611,35 +822,37 @@
       },
       {
         "kind": "food",
-        "id": "cooled-rice"
-      },
-      {
-        "kind": "food",
         "id": "barley"
       }
     ],
     "indicationId": "colorectal-cancer",
     "direction": "protective",
-    "headline": "Butyrate Production",
-    "statement": "Fiber is fermented to butyrate — fuel for colonocytes, an HDAC inhibitor, and a trigger of apoptosis in precancerous cells.",
+    "headline": "Butyrate",
+    "statement": "Gut bacteria ferment fibre into butyrate, which fuels the cells lining the colon and has anti-inflammatory and anti-cancer actions in mechanistic studies. Low amounts may instead encourage cells to grow.",
+    "summary": "Gut bacteria turn fibre into a substance that feeds the bowel lining. Whether that substance prevents cancer in people has not been shown.",
     "provenance": {
-      "source": "prototype",
-      "sourceId": "src/constants/data.ts@06ac4e5#ORGANS[colon].cards[0]",
+      "source": "curated",
+      "sourceId": "docs/claim-review.md (2026-12-22)",
       "license": "original",
-      "retrievedAt": "2026-09-29"
-    }
+      "retrievedAt": "2026-12-22"
+    },
+    "citationIds": [
+      "okeefe-2016-diet-microbes-colon-cancer"
+    ]
   },
   {
     "id": "colon-microbiome-diversity",
-    "status": "unverified",
+    "status": "verified",
+    "evidenceLevel": "emerging",
+    "intent": "prevention",
     "subjects": [
       {
-        "kind": "food",
-        "id": "kimchi"
+        "kind": "group",
+        "id": "fermented"
       },
       {
         "kind": "food",
-        "id": "miso"
+        "id": "kimchi"
       },
       {
         "kind": "food",
@@ -652,45 +865,17 @@
     ],
     "indicationId": "microbiome-diversity",
     "direction": "protective",
-    "headline": "Microbiome Diversity",
-    "statement": "Diverse gut microbiome is inversely correlated with colorectal cancer, IBD, and obesity. Variety beats quantity.",
+    "headline": "Microbiome diversity",
+    "statement": "In a 10-week randomised trial, adults who ate about six servings of fermented foods a day increased their gut microbiome diversity. The trial was small and had no untreated control group.",
+    "summary": "Eating several servings of fermented foods a day increased the variety of gut bacteria in one small trial.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#ORGANS[colon].cards[1]",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
-  },
-  {
-    "id": "colon-carcinogen-trapping",
-    "status": "unverified",
-    "subjects": [
-      {
-        "kind": "food",
-        "id": "spinach"
-      },
-      {
-        "kind": "food",
-        "id": "kale"
-      },
-      {
-        "kind": "food",
-        "id": "arugula"
-      },
-      {
-        "kind": "compound",
-        "id": "chlorophyll"
-      }
-    ],
-    "indicationId": "colorectal-cancer",
-    "direction": "protective",
-    "headline": "Carcinogen Trapping",
-    "statement": "Chlorophyll binds HAAs and PAHs in the gut before absorption. Greens with grilled meals are mechanistically protective.",
-    "provenance": {
-      "source": "prototype",
-      "sourceId": "src/constants/data.ts@06ac4e5#ORGANS[colon].cards[2]",
-      "license": "original",
-      "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "wastyk-2021-fermented-foods"
+    ]
   }
 ]

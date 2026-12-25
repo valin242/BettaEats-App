@@ -1,31 +1,30 @@
 import { StyleSheet, Text } from 'react-native';
 
-import { FontFamily } from '@/constants/tokens';
+import { Colors, FontFamily, Radii } from '@/constants/tokens';
 
 interface Props {
   label: string;
-  bg?: string;
-  color?: string;
+  /** White chips sit on grey tiles; grey chips sit on the white page. */
+  onTile?: boolean;
 }
 
-export default function Tag({ label, bg = '#e8f0e8', color = '#2d5a2d' }: Props) {
-  return (
-    <Text style={[styles.tag, { backgroundColor: bg, color }]}>
-      {label}
-    </Text>
-  );
+export default function Tag({ label, onTile = false }: Props) {
+  return <Text style={[styles.tag, onTile && styles.onTile]}>{label}</Text>;
 }
 
 const styles = StyleSheet.create({
   tag: {
-    paddingHorizontal: 9,
-    paddingVertical: 2,
-    borderRadius: 20,
-    fontSize: 11,
+    paddingHorizontal: 12,
+    paddingVertical: 5,
+    borderRadius: Radii.pill,
+    backgroundColor: Colors.bgElev,
+    color: Colors.fg1,
+    fontSize: 12,
     fontFamily: FontFamily.uiMedium,
+    lineHeight: 16,
     overflow: 'hidden',
-    marginRight: 4,
-    marginBottom: 4,
-    lineHeight: 18,
+  },
+  onTile: {
+    backgroundColor: Colors.bg,
   },
 });

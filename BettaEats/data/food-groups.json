@@ -8,6 +8,7 @@
       "border": "#90c9a4",
       "accent": "#2d7a4f"
     },
+    "about": "The cabbage family: crunchy, often slightly bitter vegetables such as broccoli, kale and cauliflower.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[cruciferous]",
@@ -24,6 +25,7 @@
       "border": "#f0b87a",
       "accent": "#b85c00"
     },
+    "about": "The onion family: garlic, onions, leeks and other strong-smelling bulbs and greens.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[allium]",
@@ -40,6 +42,7 @@
       "border": "#c49fd8",
       "accent": "#7b3fa0"
     },
+    "about": "Small, colourful fruits such as blueberries and strawberries, plus grapes and pomegranate.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[berry]",
@@ -56,6 +59,7 @@
       "border": "#96cc88",
       "accent": "#3a7a2a"
     },
+    "about": "Dark green leaves such as spinach, kale and chard, eaten raw or cooked.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[leafy]",
@@ -72,6 +76,7 @@
       "border": "#80c0a0",
       "accent": "#1a6a50"
     },
+    "about": "Drinks made by steeping tea leaves or brewing coffee beans.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[tea]",
@@ -88,6 +93,7 @@
       "border": "#f0a060",
       "accent": "#c05010"
     },
+    "about": "Roots, bark, seeds and leaves used in small amounts to flavour food.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[spice]",
@@ -104,6 +110,7 @@
       "border": "#88aed0",
       "accent": "#2a5a8a"
     },
+    "about": "Seeds that grow in pods, such as lentils and beans.",
     "provenance": {
       "source": "curated",
       "sourceId": "name from ORGANS topFoods; palette from colors_and_type.css --cat-legume-*",
@@ -120,6 +127,7 @@
       "border": "#d0b070",
       "accent": "#8a6020"
     },
+    "about": "Grains such as oats, barley and rice.",
     "provenance": {
       "source": "curated",
       "sourceId": "name from ORGANS topFoods; palette from colors_and_type.css --cat-grain-*",
@@ -136,6 +144,7 @@
       "border": "#a0a0d8",
       "accent": "#5050a0"
     },
+    "about": "Foods changed by friendly microbes, such as kimchi, miso, sauerkraut and kefir.",
     "provenance": {
       "source": "curated",
       "sourceId": "name from ORGANS topFoods; palette from colors_and_type.css --cat-fermented-*",

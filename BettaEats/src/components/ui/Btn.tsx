@@ -32,6 +32,7 @@ export default function Btn({
       ]}
       onPress={onPress}
       activeOpacity={0.7}
+      accessibilityRole="button"
     >
       <Text style={[styles.label, size === 'sm' && styles.labelSm, variant !== 'primary' && styles.labelAlt]}>
         {children}
@@ -42,26 +43,25 @@ export default function Btn({
 
 const styles = StyleSheet.create({
   base: {
-    height: 44,
-    paddingHorizontal: Spacing.sp5,
-    borderRadius: Radii.btn,
+    height: 52,
+    paddingHorizontal: Spacing.sp6,
+    borderRadius: Radii.pill,
     alignItems: 'center',
     justifyContent: 'center',
     flexDirection: 'row',
     gap: Spacing.sp2,
   },
   sm: {
-    height: 32,
-    paddingHorizontal: Spacing.sp3,
-    borderRadius: 9,
+    height: 36,
+    paddingHorizontal: Spacing.sp4,
   },
   primary: {
-    backgroundColor: Colors.brand,
+    backgroundColor: Colors.fg1,
   },
   secondary: {
     backgroundColor: Colors.surface,
     borderWidth: 1.5,
-    borderColor: Colors.brandSoftBorder,
+    borderColor: Colors.fg1,
   },
   ghost: {
     backgroundColor: 'transparent',
@@ -72,12 +72,12 @@ const styles = StyleSheet.create({
   label: {
     fontFamily: FontFamily.uiBold,
     fontSize: 14,
-    color: '#fff',
+    color: Colors.fgOnDark,
   },
   labelSm: {
     fontSize: 12,
   },
   labelAlt: {
-    color: Colors.brand,
+    color: Colors.fg1,
   },
 });

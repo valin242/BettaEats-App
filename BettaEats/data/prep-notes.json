@@ -1,92 +1,102 @@
 [
   {
     "id": "cruciferous-prep",
-    "status": "unverified",
+    "status": "verified",
+    "evidenceLevel": "emerging",
     "subject": {
       "kind": "group",
       "id": "cruciferous"
     },
-    "text": "Broccoli sprouts raw for maximum sulforaphane. Steam florets 3–4 min; add mustard powder after cooking to restore myrosinase enzyme activity.",
+    "text": "Adding powdered brown mustard seed to cooked broccoli raised sulforaphane uptake more than four-fold in a small study.",
+    "summary": "Sprinkle a little mustard powder on cooked broccoli to get more of a useful compound.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[cruciferous].prep",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "okunade-2018-mustard-sulforaphane"
+    ]
   },
   {
     "id": "allium-prep",
-    "status": "unverified",
+    "status": "verified",
+    "evidenceLevel": "preclinical",
     "subject": {
       "kind": "group",
       "id": "allium"
     },
-    "text": "Crush garlic and wait 10 minutes before cooking — this activates alliinase to produce allicin.",
+    "text": "In rats, crushed garlic that was microwaved straight away lost its ability to reduce DNA damage from a carcinogen. Letting it stand 10 minutes first kept part of that ability.",
+    "summary": "Crush garlic and let it sit 10 minutes before cooking. It may keep more of its active compounds. This advice comes from rat studies.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[allium].prep",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "song-2001-garlic-heating"
+    ]
   },
   {
     "id": "berry-prep",
-    "status": "unverified",
+    "status": "verified",
+    "evidenceLevel": "correlational",
     "subject": {
       "kind": "group",
       "id": "berry"
     },
-    "text": "Fresh or frozen whole berries — freezing preserves polyphenols. Whole fruit preferred over juice.",
+    "text": "Whole fruit, blueberries and grapes in particular, is linked with lower type 2 diabetes risk; fruit juice is linked with higher risk.",
+    "summary": "Choose whole fruit, such as blueberries or grapes, over fruit juice.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[berry].prep",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
-  },
-  {
-    "id": "leafy-prep",
-    "status": "unverified",
-    "subject": {
-      "kind": "group",
-      "id": "leafy"
     },
-    "text": "Eat with every grilled or charred meal — chlorophyll traps carcinogens in real time.",
-    "provenance": {
-      "source": "prototype",
-      "sourceId": "src/constants/data.ts@06ac4e5#FOODS[leafy].prep",
-      "license": "original",
-      "retrievedAt": "2026-09-29"
-    }
+    "citationIds": [
+      "muraki-2013-fruit-juice-t2d"
+    ]
   },
   {
     "id": "tea-prep",
-    "status": "unverified",
+    "status": "verified",
+    "evidenceLevel": "emerging",
     "subject": {
       "kind": "group",
       "id": "tea"
     },
-    "text": "Steep green tea at 160–180°F for 2–3 min. Add lemon juice; avoid milk (casein binds EGCG).",
+    "text": "In a small study, adding skimmed milk to black tea cancelled its short-term benefit for blood vessel function.",
+    "summary": "Milk may cancel one short-term benefit of black tea for your blood vessels.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[tea].prep",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "lorenz-2007-tea-milk"
+    ]
   },
   {
     "id": "spice-prep",
-    "status": "unverified",
+    "status": "verified",
+    "evidenceLevel": "emerging",
     "subject": {
       "kind": "group",
       "id": "spice"
     },
-    "text": "Always combine turmeric with black pepper — piperine boosts curcumin absorption up to 2000%.",
+    "text": "In a study of eight men, 20 mg of piperine taken with 2 g of curcumin raised curcumin absorption about twenty-fold, from a level that was barely detectable. The effect of black pepper in cooking was not tested.",
+    "summary": "The compound in black pepper helps the body absorb turmeric’s, at supplement doses. It may also affect how some medicines work.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[spice].prep",
       "license": "original",
       "retrievedAt": "2026-09-29"
-    }
+    },
+    "citationIds": [
+      "shoba-1998-piperine-curcumin"
+    ]
   }
 ]

@@ -45,6 +45,8 @@ const Palette = z.strictObject({ bg: Hex, border: Hex, accent: Hex });
 export const FoodGroup = z.strictObject({
   id: Id,
   name: Text,
+  /** One everyday sentence on what these foods are. */
+  about: Text.optional(),
   emoji: Text,
   palette: Palette,
   provenance: Provenance,
@@ -66,6 +68,8 @@ export const Compound = z.strictObject({
   id: Id,
   name: Text,
   kind: z.enum(COMPOUND_KINDS),
+  /** What it is, for a reader with no science background. Not the place for health claims. */
+  about: Text.optional(),
   aliases: Aliases,
   provenance: Provenance,
 });
@@ -96,6 +100,8 @@ export const Indication = z.strictObject({
   id: Id,
   name: Text,
   kind: z.enum(INDICATION_KINDS),
+  /** The everyday name, where `name` is a medical one. */
+  plainName: Text.optional(),
   aliases: Aliases,
   /** The body system this belongs under when browsing. Omitted for cross-cutting ones like cancer. */
   systemId: Id.optional(),
@@ -131,6 +137,8 @@ const ClaimBase = {
   /** Short lead-in for list rows, e.g. "Arterial protection". */
   headline: Text.optional(),
   statement: Text,
+  /** `statement` in everyday words. It must not claim more than the statement and its sources do. */
+  summary: Text.optional(),
   provenance: Provenance,
 };
 
@@ -162,6 +170,8 @@ const PrepBase = {
   id: Id,
   subject: ContainerRef,
   text: Text,
+  /** `text` in everyday words. */
+  summary: Text.optional(),
   provenance: Provenance,
 };
 

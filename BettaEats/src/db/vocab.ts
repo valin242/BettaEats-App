@@ -38,12 +38,19 @@ export const EVIDENCE_DESCRIPTIONS: Record<EvidenceLevel, string> = {
 export const CLAIM_STATUSES = ['verified', 'unverified'] as const;
 export type ClaimStatus = (typeof CLAIM_STATUSES)[number];
 
-export const UNVERIFIED_LABEL = 'Unverified';
+export const UNVERIFIED_LABEL = 'Not checked yet';
 export const UNVERIFIED_DESCRIPTION =
   'Carried over from an early draft and not yet checked against a published source.';
 
 export const DIRECTIONS = ['protective', 'harmful', 'no-effect', 'context-dependent'] as const;
 export type Direction = (typeof DIRECTIONS)[number];
+
+export const DIRECTION_LABELS: Record<Direction, string> = {
+  protective: 'Protective',
+  harmful: 'Harmful',
+  'no-effect': 'No effect found',
+  'context-dependent': 'Depends on context',
+};
 
 export const INTENTS = ['prevention', 'alleviation', 'treatment'] as const;
 export type Intent = (typeof INTENTS)[number];
