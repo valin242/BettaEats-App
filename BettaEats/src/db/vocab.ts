@@ -38,7 +38,7 @@ export const EVIDENCE_DESCRIPTIONS: Record<EvidenceLevel, string> = {
 export const CLAIM_STATUSES = ['verified', 'unverified'] as const;
 export type ClaimStatus = (typeof CLAIM_STATUSES)[number];
 
-export const UNVERIFIED_LABEL = 'Unverified';
+export const UNVERIFIED_LABEL = 'Not checked yet';
 export const UNVERIFIED_DESCRIPTION =
   'Carried over from an early draft and not yet checked against a published source.';
 

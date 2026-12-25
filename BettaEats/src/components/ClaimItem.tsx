@@ -2,19 +2,18 @@ import { openBrowserAsync } from 'expo-web-browser';
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 
 import EvidenceBadge from '@/components/ui/EvidenceBadge';
-import { Colors, FontFamily, Spacing } from '@/constants/tokens';
+import { Colors, FontFamily, Radii, Spacing } from '@/constants/tokens';
 import { citationsFor, foodSubjectNames, levelOf } from '@/db';
 import type { Citation, Claim } from '@/db/schema';
 import { DIRECTION_LABELS, STUDY_TYPE_LABELS } from '@/db/vocab';
 
 interface Props {
   claim: Claim;
-  accent: string;
   /** List the foods the claim names, for context outside a single food's own page. */
   showFoods?: boolean;
 }
 
-export default function ClaimItem({ claim, accent, showFoods = false }: Props) {
+export default function ClaimItem({ claim, showFoods = false }: Props) {
   const citations = citationsFor(claim);
   // Protective is the default reading, so only the other directions are called out.
   const protective = claim.direction === 'protective';
@@ -27,14 +26,14 @@ export default function ClaimItem({ claim, accent, showFoods = false }: Props) {
           {DIRECTION_LABELS[claim.direction]}
         </Text>
       )}
-      {claim.headline ? <Text style={[styles.headline, { color: accent }]}>{claim.headline}</Text> : null}
+      {claim.headline ? <Text style={styles.headline}>{claim.headline}</Text> : null}
       <Text style={styles.statement}>{claim.statement}</Text>
       {claim.status === 'verified' && claim.effectSize ? (
         <Text style={styles.effect}>Effect size: {claim.effectSize}</Text>
       ) : null}
       {foods.length > 0 ? (
-        <Text style={[styles.foods, { color: accent }]}>
-          {protective ? '🥗 Key foods: ' : 'Foods studied: '}
+        <Text style={styles.foods}>
+          {protective ? 'Key foods: ' : 'Foods studied: '}
           <Text style={styles.foodsDetail}>{foods.join(', ')}</Text>
         </Text>
       ) : null}
@@ -44,7 +43,7 @@ export default function ClaimItem({ claim, accent, showFoods = false }: Props) {
       {citations.length > 0 ? (
         <View style={styles.sources}>
           <Text style={styles.sourcesLabel}>
-            {claim.status === 'verified' ? 'Sources' : 'Candidate sources — not yet graded'}
+            {claim.status === 'verified' ? 'Sources' : 'Possible sources — not checked yet'}
           </Text>
           {citations.map((c) => (
             <CitationRow key={c.id} citation={c} />
@@ -94,7 +93,7 @@ const styles = StyleSheet.create({
     fontSize: 11,
     lineHeight: 18,
     paddingHorizontal: 8,
-    borderRadius: 4,
+    borderRadius: 999,
     overflow: 'hidden',
     color: Colors.warnFg,
     backgroundColor: Colors.warnBg,
@@ -105,12 +104,13 @@ const styles = StyleSheet.create({
   },
   headline: {
     fontFamily: FontFamily.uiBold,
-    fontSize: 12.5,
+    fontSize: 15,
+    color: Colors.fg1,
   },
   statement: {
     fontSize: 13.5,
     fontFamily: FontFamily.ui,
-    color: '#2a3a2a',
+    color: Colors.fg2,
     lineHeight: 21,
   },
   effect: {
@@ -119,8 +119,9 @@ const styles = StyleSheet.create({
     color: Colors.fg2,
   },
   foods: {
-    fontSize: 11.5,
+    fontSize: 12,
     fontFamily: FontFamily.uiBold,
+    color: Colors.fg1,
   },
   foodsDetail: {
     fontFamily: FontFamily.ui,
@@ -141,16 +142,16 @@ const styles = StyleSheet.create({
     color: Colors.fg4,
   },
   citation: {
-    borderLeftWidth: 2,
-    borderLeftColor: Colors.border1,
-    paddingLeft: Spacing.sp2,
-    paddingVertical: 2,
+    backgroundColor: Colors.bg,
+    borderRadius: Radii.inner,
+    padding: Spacing.sp3,
   },
   citationTitle: {
     fontSize: 12,
     fontFamily: FontFamily.uiMedium,
-    color: Colors.brand,
+    color: Colors.fg1,
     lineHeight: 17,
+    textDecorationLine: 'underline',
   },
   citationMeta: {
     fontSize: 11,

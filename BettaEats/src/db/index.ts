@@ -108,6 +108,13 @@ export function topFoodsForSystem(systemId: string, limit = 6): string[] {
     .map(([name]) => name);
 }
 
+/** An indication's everyday name. */
+export const plainNameOf = (indication: Indication): string => indication.plainName ?? indication.name;
+
+/** The names of the foods and groups known to contain a compound. */
+export const sourcesOfCompound = (compoundId: string): string[] =>
+  unique(db.constituents.filter((c) => c.compoundId === compoundId).map((c) => subjectName(c.subject)));
+
 export const citationsFor = (item: { citationIds: string[] }): Citation[] =>
   item.citationIds.map((id) => citationsById.get(id)).filter(defined);
 
@@ -148,9 +155,12 @@ const groupIndex: Indexed<FoodGroup>[] = db.foodGroups.map((group) => {
       [
         ...foodsInGroup(group.id).flatMap((f) => [f.name, ...f.aliases]),
         ...compoundsForGroup(group.id).flatMap((c) => [c.name, ...c.aliases]),
-        ...indicationsOf(claims).flatMap((i) => [i.name, ...i.aliases]),
+        ...indicationsOf(claims).flatMap((i) => [i.name, i.plainName ?? '', ...i.aliases]),
       ],
-      [...claims.flatMap((c) => [c.headline ?? '', c.statement]), ...prepNotesForGroup(group.id).map((p) => p.text)]
+      [
+        ...claims.flatMap((c) => [c.headline ?? '', c.statement, c.summary ?? '']),
+        ...prepNotesForGroup(group.id).map((p) => p.text),
+      ]
     ),
   };
 });
@@ -163,10 +173,10 @@ const systemIndex: Indexed<BodySystem>[] = db.systems.map((system) => {
     tiers: tiers(
       system.name,
       [
-        ...grouped.flatMap((g) => [g.indication.name, ...g.indication.aliases]),
+        ...grouped.flatMap((g) => [g.indication.name, g.indication.plainName ?? '', ...g.indication.aliases]),
         ...claims.flatMap((c) => c.subjects.map(subjectName)),
       ],
-      claims.flatMap((c) => [c.headline ?? '', c.statement])
+      claims.flatMap((c) => [c.headline ?? '', c.statement, c.summary ?? ''])
     ),
   };
 });

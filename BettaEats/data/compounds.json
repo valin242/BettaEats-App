@@ -3,6 +3,7 @@
     "id": "sulforaphane",
     "name": "Sulforaphane",
     "kind": "compound",
+    "about": "A sharp-tasting natural chemical that forms when broccoli and its relatives are chopped or chewed.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[cruciferous].compounds",
@@ -17,6 +18,7 @@
     "aliases": [
       "I3C"
     ],
+    "about": "A natural chemical released when cabbage-family vegetables are cut or chewed. Your stomach turns some of it into DIM.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[cruciferous].compounds",
@@ -31,6 +33,7 @@
     "aliases": [
       "3,3′-Diindolylmethane"
     ],
+    "about": "Short for diindolylmethane. It forms in the stomach from indole-3-carbinol, which comes from cabbage-family vegetables.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[cruciferous].compounds",
@@ -42,6 +45,7 @@
     "id": "glucosinolates",
     "name": "Glucosinolates",
     "kind": "class",
+    "about": "Sulfur compounds that give cabbage-family vegetables their bitter, peppery bite. Chopping or chewing turns them into other compounds, such as sulforaphane.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[cruciferous].compounds",
@@ -53,6 +57,7 @@
     "id": "vitamin-k",
     "name": "Vitamin K",
     "kind": "class",
+    "about": "A vitamin your body needs for blood clotting and healthy bones. If you take a blood thinner such as warfarin, ask your doctor before changing how many greens you eat.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[cruciferous].compounds",
@@ -64,6 +69,7 @@
     "id": "allicin",
     "name": "Allicin",
     "kind": "compound",
+    "about": "The compound behind the strong smell of fresh garlic. It forms when a clove is crushed or chopped.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[allium].compounds",
@@ -78,6 +84,7 @@
     "aliases": [
       "DAS"
     ],
+    "about": "A sulfur compound that helps give garlic its smell and flavour.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[allium].compounds",
@@ -89,6 +96,7 @@
     "id": "quercetin",
     "name": "Quercetin",
     "kind": "compound",
+    "about": "A plant pigment found in foods such as onions, apples, berries and tea.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[allium].compounds",
@@ -100,6 +108,7 @@
     "id": "organosulfur-compounds",
     "name": "Organosulfur compounds",
     "kind": "class",
+    "about": "The family of sulfur compounds that give garlic and onions their smell, taste and eye-watering sting.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[allium].compounds",
@@ -111,6 +120,7 @@
     "id": "resveratrol",
     "name": "Resveratrol",
     "kind": "compound",
+    "about": "A compound some plants make to protect themselves. It is found in the skin of red grapes.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[berry].compounds",
@@ -122,6 +132,7 @@
     "id": "anthocyanins",
     "name": "Anthocyanins",
     "kind": "class",
+    "about": "The natural pigments that make berries red, blue and purple.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[berry].compounds",
@@ -133,6 +144,7 @@
     "id": "ellagic-acid",
     "name": "Ellagic acid",
     "kind": "compound",
+    "about": "A plant compound found in raspberries, strawberries and pomegranate.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[berry].compounds",
@@ -144,6 +156,7 @@
     "id": "pterostilbene",
     "name": "Pterostilbene",
     "kind": "compound",
+    "about": "A close relative of resveratrol, found in small amounts in blueberries.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[berry].compounds",
@@ -155,6 +168,7 @@
     "id": "chlorophyll",
     "name": "Chlorophyll",
     "kind": "class",
+    "about": "The green pigment plants use to capture sunlight.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[leafy].compounds",
@@ -169,6 +183,7 @@
     "aliases": [
       "Vitamin B9"
     ],
+    "about": "Vitamin B9. Your body uses it to make new cells, and it is especially important before and during pregnancy.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[leafy].compounds",
@@ -180,6 +195,7 @@
     "id": "lutein",
     "name": "Lutein",
     "kind": "compound",
+    "about": "A yellow pigment found in leafy greens and egg yolks. The body stores it in the eyes and brain.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[leafy].compounds",
@@ -194,6 +210,7 @@
     "aliases": [
       "Dietary nitrate"
     ],
+    "about": "Natural compounds that plants take up from soil. The body can turn them into nitric oxide, which widens blood vessels.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[leafy].compounds",
@@ -208,6 +225,7 @@
     "aliases": [
       "Epigallocatechin gallate"
     ],
+    "about": "The most plentiful of the plant compounds, called catechins, in green tea.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[tea].compounds",
@@ -222,6 +240,7 @@
     "aliases": [
       "L-theanine"
     ],
+    "about": "An amino acid that is rare outside the tea plant. It adds to the savoury taste of tea.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[tea].compounds",
@@ -233,6 +252,7 @@
     "id": "chlorogenic-acid",
     "name": "Chlorogenic acid",
     "kind": "compound",
+    "about": "A plant compound that is plentiful in coffee and adds to its slightly bitter taste.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[tea].compounds",
@@ -244,6 +264,7 @@
     "id": "theaflavins",
     "name": "Theaflavins",
     "kind": "class",
+    "about": "Reddish compounds that form when tea leaves are made into black tea. They give it its colour.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[tea].compounds",
@@ -255,6 +276,7 @@
     "id": "curcumin",
     "name": "Curcumin",
     "kind": "compound",
+    "about": "The bright yellow pigment in turmeric. On its own, the body absorbs very little of it.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[spice].compounds",
@@ -266,6 +288,7 @@
     "id": "gingerols",
     "name": "Gingerols",
     "kind": "class",
+    "about": "The compounds that give fresh ginger its spicy heat.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[spice].compounds",
@@ -277,6 +300,7 @@
     "id": "carnosic-acid",
     "name": "Carnosic acid",
     "kind": "compound",
+    "about": "A plant compound in rosemary that helps stop oils from going rancid.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[spice].compounds",
@@ -288,6 +312,7 @@
     "id": "cinnamaldehyde",
     "name": "Cinnamaldehyde",
     "kind": "compound",
+    "about": "The compound that gives cinnamon its smell and taste.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[spice].compounds",
@@ -299,6 +324,7 @@
     "id": "piperine",
     "name": "Piperine",
     "kind": "compound",
+    "about": "The compound that gives black pepper its bite. It can change how the body absorbs other things, including some medicines.",
     "provenance": {
       "source": "prototype",
       "sourceId": "src/constants/data.ts@06ac4e5#FOODS[spice].compounds",

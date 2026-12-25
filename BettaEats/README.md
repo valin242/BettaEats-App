@@ -39,6 +39,14 @@ npm run db:build   # validate data/, then regenerate src/db/db.generated.json
 npm run db:check   # fail if the generated file is out of date (for CI)
 ```
 
+### Plain-language text
+
+The app leads with everyday wording: `about` on food groups and compounds, `plainName` on indications, and
+`summary` on claims and prep notes. The technical `statement` and `text` are kept and shown under
+"Read the science". The first version of this wording was drafted by an AI model (Claude, 2026-12-21) from the
+existing statements and [the claim review](docs/claim-review.md), and no person has checked it yet. When you
+edit a claim, edit its `summary` too.
+
 ### What the validator enforces
 
 - **Verified claims are cited.** A claim is `verified` or `unverified`. A verified claim needs at least

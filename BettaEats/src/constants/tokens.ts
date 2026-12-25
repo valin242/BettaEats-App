@@ -3,40 +3,26 @@ import type { EvidenceLevel } from '@/db/vocab';
 export const Colors = {
   // Backgrounds
   bg: '#ffffff',
-  bgElev: '#f6f9f6',
+  /** Bento tiles and other raised areas on the white page. */
+  bgElev: '#f5f5f4',
   surface: '#ffffff',
 
-  // Foregrounds
-  fg1: '#1c2b1c',
-  fg2: '#3d5a3e',
-  fg3: '#5a6a5a',
-  fg4: '#5b6e5c',
-  fg5: '#a0b0a0',
+  // Foregrounds: black text, stepping down to neutral greys
+  fg1: '#0b0b0b',
+  fg2: '#262626',
+  fg3: '#454545',
+  fg4: '#666666',
   fgOnDark: '#ffffff',
-  fgOnDarkMuted: '#a8c5a8',
 
   // Borders
-  border1: '#dde8d8',
-  border2: '#e8ede8',
+  border1: '#e4e4e2',
+  border2: '#eeeeec',
 
-  // Brand
-  brand: '#2d7a4f',
-  brandDark: '#1c2b1c',
-  brandMid: '#3d5a3e',
-  brandPress: '#205838',
-  brandSoft: '#e8f5ec',
-  brandSoftBorder: '#90c9a4',
-
-  // Status
-  warnBg: '#fffbe8',
-  warnFg: '#7a6010',
-  warnBorder: '#f0d060',
-  corrBg: '#f3eaf8',
-  corrFg: '#5b2080',
-  corrBorder: '#c49fd8',
+  // Status. Colour is kept only where it carries meaning.
+  warnBg: '#fff6da',
+  warnFg: '#6e5200',
   dangerBg: '#fdecea',
-  dangerFg: '#7a2020',
-  dangerBorder: '#f09090',
+  dangerFg: '#8a1f1f',
 } as const;
 
 export const Spacing = {
@@ -53,47 +39,33 @@ export const Spacing = {
 } as const;
 
 export const Radii = {
-  card: 14,
-  cardSm: 8,
+  /** Bento tiles. */
+  tile: 24,
+  /** The white sheet that slides over a photo. */
+  sheet: 30,
+  inner: 16,
   pill: 9999,
-  tag: 20,
-  btn: 12,
-  btnSm: 9,
-  input: 30,
 } as const;
 
+/** Gap between bento tiles, and the widest the content column grows on large screens. */
+export const Bento = { gap: 12, maxWidth: 600 } as const;
+
 export const Shadows = {
-  shadow1: {
-    shadowColor: '#000',
-    shadowOffset: { width: 0, height: 2 },
-    shadowOpacity: 0.05,
-    shadowRadius: 8,
-    elevation: 2,
-  },
-  shadow3: {
+  /** For controls floating over a photo or the page. */
+  float: {
     shadowColor: '#000',
     shadowOffset: { width: 0, height: 6 },
-    shadowOpacity: 0.10,
-    shadowRadius: 24,
-    elevation: 6,
-  },
-  shadowHeader: {
-    shadowColor: '#1c2b1c',
-    shadowOffset: { width: 0, height: 2 },
-    shadowOpacity: 0.06,
-    shadowRadius: 12,
-    elevation: 3,
+    shadowOpacity: 0.1,
+    shadowRadius: 16,
+    elevation: 4,
   },
 } as const;
 
 export const FontFamily = {
-  display: 'Lora_700Bold',
-  displayItalic: 'Lora_400Regular_Italic',
-  displayRegular: 'Lora_400Regular',
+  display: 'DMSans_700Bold',
   ui: 'DMSans_400Regular',
   uiMedium: 'DMSans_500Medium',
   uiBold: 'DMSans_700Bold',
-  mono: 'Courier',
 } as const;
 
 /**

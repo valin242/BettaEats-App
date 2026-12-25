@@ -1,5 +1,6 @@
 import { StyleSheet, Text, View } from 'react-native';
 
+import Icon, { type IconName } from '@/components/ui/Icon';
 import { Colors, FontFamily, Radii, Spacing } from '@/constants/tokens';
 
 type Kind = 'info' | 'corr' | 'danger';
@@ -9,18 +10,13 @@ interface Props {
   children: React.ReactNode;
 }
 
-const STYLES: Record<Kind, { bg: string; border: string; fg: string; icon: string }> = {
-  info: { bg: Colors.warnBg, border: Colors.warnBorder, fg: Colors.warnFg, icon: 'ℹ️' },
-  corr: { bg: Colors.corrBg, border: Colors.corrBorder, fg: Colors.corrFg, icon: '📊' },
-  danger: { bg: Colors.dangerBg, border: Colors.dangerBorder, fg: Colors.dangerFg, icon: '⚠️' },
-};
+const ICONS: Record<Kind, IconName> = { info: 'about', corr: 'evidence', danger: 'warning' };
 
 export default function Disclaimer({ kind = 'info', children }: Props) {
-  const s = STYLES[kind];
   return (
-    <View style={[styles.container, { backgroundColor: s.bg, borderColor: s.border }]}>
-      <Text style={styles.icon}>{s.icon}</Text>
-      <Text style={[styles.text, { color: s.fg }]}>{children}</Text>
+    <View style={styles.container}>
+      <Icon name={ICONS[kind]} size={20} />
+      <Text style={styles.text}>{children}</Text>
     </View>
   );
 }
@@ -32,24 +28,21 @@ export function DisclaimerBold({ children }: { children: React.ReactNode }) {
 const styles = StyleSheet.create({
   container: {
     flexDirection: 'row',
-    gap: Spacing.sp2,
+    gap: Spacing.sp3,
     alignItems: 'flex-start',
-    borderWidth: 1,
-    borderRadius: Radii.cardSm,
-    padding: Spacing.sp3,
-    marginVertical: Spacing.sp2,
-  },
-  icon: {
-    fontSize: 14,
-    lineHeight: 18,
+    backgroundColor: Colors.bgElev,
+    borderRadius: Radii.tile,
+    padding: Spacing.sp4,
   },
   text: {
     flex: 1,
-    fontSize: 11.5,
+    fontSize: 12,
     fontFamily: FontFamily.ui,
-    lineHeight: 17,
+    color: Colors.fg3,
+    lineHeight: 18,
   },
   bold: {
     fontFamily: FontFamily.uiBold,
+    color: Colors.fg1,
   },
 });

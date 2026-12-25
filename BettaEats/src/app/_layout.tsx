@@ -1,14 +1,4 @@
-import {
-  DMSans_300Light,
-  DMSans_400Regular,
-  DMSans_500Medium,
-  DMSans_700Bold,
-} from '@expo-google-fonts/dm-sans';
-import {
-  Lora_400Regular,
-  Lora_400Regular_Italic,
-  Lora_700Bold,
-} from '@expo-google-fonts/lora';
+import { DMSans_400Regular, DMSans_500Medium, DMSans_700Bold } from '@expo-google-fonts/dm-sans';
 import { useFonts } from 'expo-font';
 import { Stack } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
@@ -22,10 +12,6 @@ SplashScreen.preventAutoHideAsync();
 
 export default function RootLayout() {
   const [fontsLoaded, fontError] = useFonts({
-    Lora_400Regular,
-    Lora_400Regular_Italic,
-    Lora_700Bold,
-    DMSans_300Light,
     DMSans_400Regular,
     DMSans_500Medium,
     DMSans_700Bold,
@@ -43,7 +29,7 @@ export default function RootLayout() {
     <SafeAreaProvider>
       <AppContextProvider>
         {/* The palette is light-only, so pin dark glyphs rather than letting
-            "automatic" hand us light text on a white app bar. */}
+            "automatic" hand us light text on a white page. */}
         <StatusBar style="dark" />
         <Stack screenOptions={{ headerShown: false }}>
           <Stack.Screen name="index" />
