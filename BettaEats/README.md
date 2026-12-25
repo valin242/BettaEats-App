@@ -43,9 +43,14 @@ npm run db:check   # fail if the generated file is out of date (for CI)
 
 The app leads with everyday wording: `about` on food groups and compounds, `plainName` on indications, and
 `summary` on claims and prep notes. The technical `statement` and `text` are kept and shown under
-"Read the science". The first version of this wording was drafted by an AI model (Claude, 2026-12-21) from the
-existing statements and [the claim review](docs/claim-review.md), and no person has checked it yet. When you
-edit a claim, edit its `summary` too.
+"Read the science". When you edit a claim, edit its `summary` too.
+
+An AI model (Claude) drafted all of this wording. How far each part has been checked:
+
+- **`summary`:** Claude checked these against the cited papers, and the owner approved the changes on
+  2026-12-22 and 2026-12-24. Five entries rest on abstracts alone.
+  [The claim review](docs/claim-review.md) lists them and what was read.
+- **`about` and `plainName`:** no person has checked these yet.
 
 ### What the validator enforces
 
